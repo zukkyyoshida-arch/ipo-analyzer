@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-11-29T17:02:08.001Z",
-  "coveredFrom": "2026-06-02",
-  "coveredThrough": "2026-11-28",
+  "generatedAt": "2026-12-01T17:02:10.195Z",
+  "coveredFrom": "2026-06-04",
+  "coveredThrough": "2026-11-30",
   "source": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）。EDINET閲覧（提出）サイトの大量保有報告書・変更報告書をもとに カブレーダー が加工して作成（注目度・並び順は カブレーダー 独自のもので、金融庁が作成したものではありません）",
   "items": [
+    {"code":"5537","name":"AlbaLink","docId":"S100YXLW","submitDate":"2026-11-30","filer":"内木場 隼","formType":"change","ratio":0.167,"prevRatio":0.1776,"delta":-0.0106,"purpose":"安定株主として保有","shares":1384500,"reason":"担保契約等重要な契約の締結","obligationDate":"2026-11-20","listingDate":"2025-12-15"},
+    {"code":"664A","name":"TOKIUM","docId":"S100ZJFN","submitDate":"2026-11-30","filer":"株式会社リロクラブ","formType":"new","ratio":0.0613,"prevRatio":null,"delta":null,"purpose":"発行者との資本業務提携","shares":637320,"reason":"","obligationDate":"2026-11-25","listingDate":"2026-11-25"},
     {"code":"149A","name":"シンカ","docId":"S100ZJT5","submitDate":"2026-11-27","filer":"光通信株式会社","holders":2,"formType":"new","ratio":0.0501,"prevRatio":null,"delta":null,"purpose":"純投資","shares":171100,"reason":"","obligationDate":"2026-11-19","listingDate":"2024-03-27"},
     {"code":"581A","name":"GO","docId":"S100ZK8E","submitDate":"2026-11-27","filer":"日本交通ホールディングス株式会社","holders":2,"formType":"change","ratio":0.2602,"prevRatio":0.2749,"delta":-0.0147,"purpose":"グループ企業としての安定株主として長期保有を目的／発行者の役員として保有","shares":21866200,"reason":"株券等保有割合の1%以上の減少提出者1につき単体株券等保有割合の1%以上の減少提出者2につき株券等の内訳の変更","obligationDate":"2026-11-19","listingDate":"2026-06-16"},
     {"code":"653A","name":"MabGenesis","docId":"S100ZJAY","submitDate":"2026-11-27","filer":"五内川 拡史","holders":2,"formType":"change","ratio":0.0621,"prevRatio":null,"delta":null,"purpose":"純投資","shares":500000,"reason":"委任状を新たに添付","obligationDate":"2026-11-02","listingDate":"2026-11-02"},
@@ -380,7 +382,6 @@
     {"code":"186A","name":"アストロスケールホールディングス","docId":"S100Y89X","submitDate":"2026-06-04","filer":"野村證券株式会社","holders":2,"formType":"changeSpecial","ratio":0.0481,"prevRatio":0.054,"delta":-0.0059,"purpose":"証券業務に係る商品在庫として保有している。／証券業務に係わる商品在庫として保有している。／信託財産の運用として保有している。","shares":6537075,"reason":"・共同保有者の減少・ノムラ インターナショナル ピーエルシー(NOMURA INTERNATIONAL PLC)の株券等保有割合の1%以上の減少","obligationDate":"2026-05-29","listingDate":"2024-06-05"},
     {"code":"277A","name":"グロービング","docId":"S100Y8LZ","submitDate":"2026-06-04","filer":"モルガン・スタンレーMUFG証券株式会社","holders":3,"formType":"changeSpecial","ratio":0.034,"prevRatio":0.0548,"delta":-0.0208,"purpose":"証券業務等にかかる保有","shares":976566,"reason":"株券等保有割合の1%以上の減少、単体株券等保有割合の変更、重要な契約の変更","obligationDate":"2026-05-29","listingDate":"2024-11-29"},
     {"code":"471A","name":"NSグループ","docId":"S100Y865","submitDate":"2026-06-04","filer":"ビーシーピーイー セイ ケイマン エルピー","holders":2,"formType":"bulkTransfer","ratio":0,"prevRatio":0.0665,"delta":-0.0665,"purpose":"該当事項はありません","shares":0,"reason":"株券等保有割合の1%以上の減少単体株券等保有割合の1%以上の減少","obligationDate":"2026-05-29","listingDate":"2025-12-16"},
-    {"code":"544A","name":"GMSグループ（株） *","docId":"S100Y89F","submitDate":"2026-06-04","filer":"清原 達郎","formType":"new","ratio":0.0761,"prevRatio":null,"delta":null,"purpose":"純投資","shares":5395985,"reason":"","obligationDate":"2026-04-01","listingDate":"2026-04-01"},
-    {"code":"280A","name":"ＴＭＨ","docId":"S100Y7VT","submitDate":"2026-06-02","filer":"SBIインベストメント株式会社","holders":2,"formType":"change","ratio":0.0428,"prevRatio":0.0577,"delta":-0.0149,"purpose":"当社が無限責任組合員となっているSBI AI&amp;Blockchain 投資事業有限責任組合の保有目的は純投資です。／証券業務に係る商品在庫として保有している。","shares":160081,"reason":"株券等保有割合の1%以上の減少及び単体株券等保有割合の1%以上の減少","obligationDate":"2026-05-26","listingDate":"2024-12-04"}
+    {"code":"544A","name":"GMSグループ（株） *","docId":"S100Y89F","submitDate":"2026-06-04","filer":"清原 達郎","formType":"new","ratio":0.0761,"prevRatio":null,"delta":null,"purpose":"純投資","shares":5395985,"reason":"","obligationDate":"2026-04-01","listingDate":"2026-04-01"}
   ]
 }

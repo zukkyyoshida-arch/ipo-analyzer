@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-11-28T17:03:10.665Z",
-  "asOf": "2026-11-01",
+  "generatedAt": "2026-12-01T17:04:06.659Z",
+  "asOf": "2026-12-02",
   "months": {
     "1": {
-      "listedCount": 40,
-      "itemCount": 40
+      "listedCount": 0,
+      "itemCount": 0
     },
     "2": {
-      "listedCount": 147,
-      "itemCount": 147
+      "listedCount": 0,
+      "itemCount": 0
     },
     "3": {
-      "listedCount": 855,
-      "itemCount": 855
+      "listedCount": 0,
+      "itemCount": 0
     },
     "4": {
-      "listedCount": 33,
-      "itemCount": 33
+      "listedCount": 0,
+      "itemCount": 0
     },
     "5": {
-      "listedCount": 42,
-      "itemCount": 42
+      "listedCount": 0,
+      "itemCount": 0
     },
     "6": {
-      "listedCount": 145,
-      "itemCount": 145
+      "listedCount": 0,
+      "itemCount": 0
     },
     "7": {
-      "listedCount": 42,
-      "itemCount": 42
+      "listedCount": 0,
+      "itemCount": 0
     },
     "8": {
-      "listedCount": 126,
-      "itemCount": 126
+      "listedCount": 0,
+      "itemCount": 0
     },
     "9": {
-      "listedCount": 443,
-      "itemCount": 443
+      "listedCount": 0,
+      "itemCount": 0
     },
     "10": {
-      "listedCount": 40,
-      "itemCount": 40
+      "listedCount": 0,
+      "itemCount": 0
     },
     "11": {
-      "listedCount": 47,
-      "itemCount": 47
+      "listedCount": 0,
+      "itemCount": 0
     },
     "12": {
-      "listedCount": 229,
-      "itemCount": 229
+      "listedCount": 0,
+      "itemCount": 0
     }
   }
 }
