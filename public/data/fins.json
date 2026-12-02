@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T17:03:42.165Z",
-  "asOf": "2026-09-09",
+  "generatedAt": "2026-12-02T17:03:29.624Z",
+  "asOf": "2026-09-10",
   "source": "J-Quants",
   "delayNote": "無料枠は約12週遅延",
   "items": {
@@ -804,6 +804,22 @@
         "sales": 369000000,
         "op": -829000000,
         "discDate": "2026-08-14",
+        "progressOpPct": null,
+        "progressSalesPct": null,
+        "cumulative": null
+      }
+    },
+    "215A": {
+      "code": "215A",
+      "fy": null,
+      "prevFy": null,
+      "forecast": null,
+      "latestQuarter": {
+        "type": "1Q",
+        "periodEnd": "2026-07-31",
+        "sales": 10443000000,
+        "op": 1937000000,
+        "discDate": "2026-09-10",
         "progressOpPct": null,
         "progressSalesPct": null,
         "cumulative": null
@@ -1880,6 +1896,22 @@
         "progressSalesPct": 23.4,
         "cumulative": null
       }
+    },
+    "350A": {
+      "code": "350A",
+      "fy": {
+        "period": "2026-07",
+        "sales": 7113000000,
+        "op": 3017000000,
+        "np": 2037000000,
+        "eqAR": 34.1,
+        "cfo": -1849000000,
+        "sharesOutstanding": 41820180,
+        "discDate": "2026-09-10"
+      },
+      "prevFy": null,
+      "forecast": null,
+      "latestQuarter": null
     },
     "352A": {
       "code": "352A",
