@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T17:03:29.624Z",
-  "asOf": "2026-09-10",
+  "generatedAt": "2026-12-03T17:03:44.710Z",
+  "asOf": "2026-09-11",
   "source": "J-Quants",
   "delayNote": "無料枠は約12週遅延",
   "items": {
@@ -629,7 +629,16 @@
       },
       "prevFy": null,
       "forecast": null,
-      "latestQuarter": null
+      "latestQuarter": {
+        "type": "1Q",
+        "periodEnd": "2026-07-31",
+        "sales": 1195000000,
+        "op": -2750000000,
+        "discDate": "2026-09-11",
+        "progressOpPct": null,
+        "progressSalesPct": null,
+        "cumulative": null
+      }
     },
     "189A": {
       "code": "189A",
@@ -808,6 +817,22 @@
         "progressSalesPct": null,
         "cumulative": null
       }
+    },
+    "211A": {
+      "code": "211A",
+      "fy": {
+        "period": "2026-07",
+        "sales": 5883000000,
+        "op": 457000000,
+        "np": 314000000,
+        "eqAR": 47.6,
+        "cfo": 302000000,
+        "sharesOutstanding": 1012500,
+        "discDate": "2026-09-11"
+      },
+      "prevFy": null,
+      "forecast": null,
+      "latestQuarter": null
     },
     "215A": {
       "code": "215A",
@@ -2399,25 +2424,91 @@
         "cumulative": null
       }
     },
+    "446A": {
+      "code": "446A",
+      "fy": null,
+      "prevFy": null,
+      "forecast": {
+        "period": "2027-01",
+        "sales": 40560000000,
+        "op": 9207000000,
+        "np": 6823000000,
+        "discDate": "2026-09-11"
+      },
+      "latestQuarter": {
+        "type": "2Q",
+        "periodEnd": "2026-07-31",
+        "sales": 18445000000,
+        "op": 3766000000,
+        "discDate": "2026-09-11",
+        "progressOpPct": 40.9,
+        "progressSalesPct": 45.5,
+        "cumulative": null
+      }
+    },
     "456A": {
       "code": "456A",
       "fy": null,
       "prevFy": null,
       "forecast": {
         "period": "2027-01",
-        "sales": 18500000000,
-        "op": 4800000000,
-        "np": 3300000000,
-        "discDate": "2026-06-15"
+        "sales": 19200000000,
+        "op": 5300000000,
+        "np": 3700000000,
+        "discDate": "2026-09-11"
       },
       "latestQuarter": {
-        "type": "1Q",
-        "periodEnd": "2026-04-30",
-        "sales": 4299000000,
-        "op": 1233000000,
-        "discDate": "2026-06-15",
-        "progressOpPct": 25.7,
-        "progressSalesPct": 23.2,
+        "type": "2Q",
+        "periodEnd": "2026-07-31",
+        "sales": 8758000000,
+        "op": 2456000000,
+        "discDate": "2026-09-11",
+        "progressOpPct": 46.3,
+        "progressSalesPct": 45.6,
+        "cumulative": true
+      }
+    },
+    "460A": {
+      "code": "460A",
+      "fy": null,
+      "prevFy": null,
+      "forecast": {
+        "period": "2026-10",
+        "sales": 2955000000,
+        "op": 469000000,
+        "np": 292000000,
+        "discDate": "2026-09-11"
+      },
+      "latestQuarter": {
+        "type": "3Q",
+        "periodEnd": "2026-07-31",
+        "sales": 2078000000,
+        "op": 308000000,
+        "discDate": "2026-09-11",
+        "progressOpPct": 65.7,
+        "progressSalesPct": 70.3,
+        "cumulative": null
+      }
+    },
+    "462A": {
+      "code": "462A",
+      "fy": null,
+      "prevFy": null,
+      "forecast": {
+        "period": "2026-10",
+        "sales": 1800000000,
+        "op": -799000000,
+        "np": -990000000,
+        "discDate": "2026-09-11"
+      },
+      "latestQuarter": {
+        "type": "3Q",
+        "periodEnd": "2026-07-31",
+        "sales": 1208000000,
+        "op": -684000000,
+        "discDate": "2026-09-11",
+        "progressOpPct": null,
+        "progressSalesPct": 67.1,
         "cumulative": null
       }
     },
