@@ -1,9 +1,9 @@
 {
-  "sentiment": "neutral",
+  "sentiment": "strong",
   "indicators": {
     "nikkeiTrend": "up",
-    "growth250Trend": "down",
+    "growth250Trend": "flat",
     "recentIpoAvgReturn": 46.890842869941665
   },
-  "updatedAt": "2026-12-03T17:02:41.064Z"
+  "updatedAt": "2026-12-04T17:02:32.315Z"
 }
