@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:01:54.810Z",
+  "generatedAt": "2026-12-05T17:02:15.359Z",
   "items": [
     {"edinetCode":"E00410","code":"409A","name":"オリオンビール","listingDate":"2025-09-25"},
     {"edinetCode":"E00467","code":"250A","name":"シマダヤ","listingDate":"2024-10-01"},
@@ -184,6 +184,8 @@
     {"edinetCode":"E42192","code":"660A","name":"RECEPTIONIST","listingDate":"2026-11-10"},
     {"edinetCode":"E42195","code":"652A","name":"トグルホールディングス（株）","listingDate":"2026-10-30"},
     {"edinetCode":"E42213","code":"653A","name":"MabGenesis","listingDate":"2026-11-02"},
-    {"edinetCode":"E42255","code":"664A","name":"TOKIUM","listingDate":"2026-11-25"}
+    {"edinetCode":"E42255","code":"664A","name":"TOKIUM","listingDate":"2026-11-25"},
+    {"edinetCode":"E42285","code":"669A","name":"Ｍ＆Ａロイヤルアドバイザリー","listingDate":"2026-12-03"},
+    {"edinetCode":"E42293","code":"667A","name":"ジャパンホームシールド（株）","listingDate":"2026-11-30"}
   ]
 }
