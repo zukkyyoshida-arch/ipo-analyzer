@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T17:03:27.704Z",
-  "asOf": "2026-09-14",
+  "generatedAt": "2026-12-07T17:03:30.556Z",
+  "asOf": "2026-09-15",
   "source": "J-Quants",
   "delayNote": "無料枠は約12週遅延",
   "items": {
@@ -1018,11 +1018,11 @@
       "fy": null,
       "prevFy": null,
       "forecast": {
-        "period": "2026-08",
-        "sales": 4657000000,
-        "op": 413000000,
-        "np": 272000000,
-        "discDate": "2026-07-15"
+        "period": "2027-08",
+        "sales": 4670000000,
+        "op": 506000000,
+        "np": 381000000,
+        "discDate": "2026-09-15"
       },
       "latestQuarter": {
         "type": "3Q",
