@@ -1,22 +1,14 @@
 {
- "generatedAt": "2026-12-12T17:03:40.739Z",
- "asOf": "2026-12-13",
+ "generatedAt": "2026-12-13T17:03:30.268Z",
+ "asOf": "2026-12-14",
  "marketRet1m": null,
  "marketDown": false,
  "months": [
   {
-   "month": 1,
-   "year": 2027,
-   "lastCumDate": "2027-01-27",
-   "entryDays": 30,
-   "matched": 0,
-   "items": []
-  },
-  {
    "month": 2,
    "year": 2027,
    "lastCumDate": "2027-02-24",
-   "entryDays": 48,
+   "entryDays": 47,
    "matched": 0,
    "items": []
   },
@@ -24,7 +16,15 @@
    "month": 3,
    "year": 2027,
    "lastCumDate": "2027-03-29",
-   "entryDays": 70,
+   "entryDays": 69,
+   "matched": 0,
+   "items": []
+  },
+  {
+   "month": 4,
+   "year": 2027,
+   "lastCumDate": "2027-04-27",
+   "entryDays": 90,
    "matched": 0,
    "items": []
   }
