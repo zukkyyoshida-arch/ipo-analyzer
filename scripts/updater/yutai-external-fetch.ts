@@ -1,6 +1,6 @@
 import type { YutaiItem } from "../../src/lib/yutai/types";
 import { fetchJpxEarningsRows, nextEarningsByCode, type EarningsRow } from "./yutai-earnings";
-import { fetchYutaiDetail, type YutaiDetail } from "./yutai-detail";
+import { fetchSectorMaster, fetchYutaiDetail, type YutaiDetail } from "./yutai-detail";
 import { loadAllCached, readCache, writeCache } from "./yutai-cache";
 import { fetchProfitTrend, fetchYahooEarningsDate, type ProfitTrend } from "./yutai-yahoo";
 import type { EarningsInfo, ExternalData } from "./yutai-external";
@@ -50,10 +50,16 @@ export async function loadExternalData(now: Date, opts: LoadExternalOptions): Pr
   const todayIso = jstDateIso(now);
 
   if (opts.detailItems) {
-    const urlByCode = new Map(opts.detailItems.map((it) => [it.code, it.detailUrl]));
-    const codes = limited([...urlByCode.keys()].sort());
+    const codes = limited([...new Set(opts.detailItems.map((it) => it.code))].sort());
     console.log(`優待の詳細ページを用意します（${codes.length} 銘柄）`);
-    const r = await loadAllCached<YutaiDetail>("yutai-detail", codes, now, (c) => fetchYutaiDetail(urlByCode.get(c) ?? ""), {
+    // 業種名は ID で返るので、先に業種マスタを 1 回だけ取る（取れなければ業種は空のまま進める）
+    let sectors = new Map<string, string>();
+    try {
+      sectors = await fetchSectorMaster();
+    } catch (err) {
+      console.warn(`  業種マスタを取れなかったため業種は空になります: ${(err as Error).message}`);
+    }
+    const r = await loadAllCached<YutaiDetail>("yutai-detail", codes, now, (c) => fetchYutaiDetail(c, sectors), {
       label: "詳細ページ",
     });
     ext.detail = r.values;

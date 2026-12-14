@@ -1,0 +1,104 @@
+{
+ "appData": {
+  "success": true,
+  "applicationDatetime": "2026-12-14 10:27:34",
+  "message": null,
+  "jwtToken": null,
+  "details": null
+ },
+ "resData": {
+  "stockCode": "9553",
+  "jpCorpName": "(株)マイクロアド",
+  "prDept": null,
+  "marketId": "2",
+  "businessId": "33",
+  "settlementMonthType": 12,
+  "benefitIds": [
+   "10"
+  ],
+  "quotaCountId": 2,
+  "quotadates": [
+   "3月末日",
+   "9月末日"
+  ],
+  "tradeUnit": 100,
+  "longTermOwnedFlg": false,
+  "onlyLongTermOwnedFlg": false,
+  "socialContributionFlg": false,
+  "gapByStockFlg": false,
+  "selectSystemFlg": true,
+  "stockPrice": 499,
+  "divMoneyType": "2",
+  "stockNum1": null,
+  "stockNum2": null,
+  "stockNum3": null,
+  "stockNum4": null,
+  "benefitYield": 3.5,
+  "dividendYield": 0.0,
+  "realYield": 3.5,
+  "activeCompanyFlg": false,
+  "documentRequestFlg": false,
+  "corpOutline": "-",
+  "postalCode": "1500031",
+  "corpAddress": "東京都渋谷区桜丘町20-1 渋谷インフォスタワー13F",
+  "telNumber": "05017530440",
+  "corpUrl": "https://www.microad.co.jp/",
+  "movieTitle": null,
+  "movieTagUrl": null,
+  "benefitPoint": null,
+  "oneColumnFlg": false,
+  "defaultSalesName": null,
+  "defaultOperatingIncomeName": null,
+  "defaultNetIncomeName": null,
+  "corpNotes": null,
+  "courtesyProductList": [
+   {
+    "itemNo": 1,
+    "itemName": "デジタルギフト（R）",
+    "itemDetail": null,
+    "notes": "※優待品の選択方法：対象株主宛に郵送される「株主優待のご案内」に沿って、有効期間内に希望品目を選択し受取手続きを行う必要有。\r\n\r\n※対象となる交換先は下記の予定（変更の可能性有）。\r\nAmazon ギフトカード／QUO カード Pay／PayPay マネーライト／d ポイント／au PAY ギフトカード／Visa e ギフト vanilla／図書カード NEXT／Uber Taxi ギフトカード／Uber Eats ギフトカード／Google Play ギフトコード／PlayStation（R）Store チケット／DMM プリペイドカード 等",
+    "itemImageUrl": null,
+    "productStockList": [
+     {
+      "stockNumInfoNo": 1,
+      "stockNum": "800株以上",
+      "detail": "7,000円分",
+      "productStockImageUrl": null
+     }
+    ]
+   }
+  ],
+  "activeCompany": null,
+  "performanceActualList": [],
+  "tdnetList": [
+   {
+    "disclosedDate": "2026-11-27",
+    "title": "第20回定時株主総会招集通知及び株主総会資料",
+    "disclosureInfoUrls": []
+   },
+   {
+    "disclosedDate": "2026-11-27",
+    "title": "第20回定時株主総会　その他の電子提供措置事項（交付書面省略事項）",
+    "disclosureInfoUrls": []
+   },
+   {
+    "disclosedDate": "2026-11-13",
+    "title": "2026年９月期　決算短信[日本基準]（連結）",
+    "disclosureInfoUrls": []
+   },
+   {
+    "disclosedDate": "2026-11-13",
+    "title": "繰延税金資産、繰延税金負債、のれんの減損損失及び連結子会社株式の減損処理等による特別損失及び営業外費用の計上に関するお知らせ",
+    "disclosureInfoUrls": []
+   },
+   {
+    "disclosedDate": "2026-11-13",
+    "title": "2026年９月期　通期連結業績予想値と実績値との差異に関するお知らせ",
+    "disclosureInfoUrls": []
+   }
+  ],
+  "randomCompanyList": [],
+  "favoriteRegisteredFlg": false
+ },
+ "errorData": null
+}

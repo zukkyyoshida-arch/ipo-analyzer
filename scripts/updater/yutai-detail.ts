@@ -1,13 +1,17 @@
 import { HTTP_TIMEOUT_MS, USER_AGENT } from "./config";
-import { decodeHtmlEntities } from "./yutai";
+import { DAIWAIR_ORIGIN, decodeHtmlEntities, yutaiDetailApiUrl } from "./yutai";
 import type { YutaiStatus } from "../../src/lib/yutai/types";
 
-// 大和IR 株主優待ガイドの銘柄詳細ページ（/stock/detail/<code>）のパース。純関数と取得。
-// ページの構造（2026-10 時点）:
-//   - <div class="title_list"> の <li><span>業種</span><span>サービス業</span></li>
-//   - <div class="product_info"> … <div class="single_price"> の手前までが優待内容（本文と「※」の注記）
-//   - <hr id="anc05"> 以降が適時開示（TDnet）の見出し一覧
+// 大和IR 株主優待ガイドの銘柄詳細（公開 API /api/v1/public/courtesy/<code> の JSON）のパース。純関数と取得。
+// 応答の resData（2026-12 時点）:
+//   - businessId: 業種の ID（東証 33 業種。名前は共通マスタ API の mst_business から引く）
+//   - courtesyProductList[]: 優待内容（itemName・itemDetail・notes と、株数ごとの productStockList[].stockNum / detail）
+//   - corpNotes / benefitPoint: 会社ごとの注記・優待のポイント（無いことが多い）
+//   - tdnetList[]: 適時開示（TDnet）の見出し（title）
 // 廃止・変更の注記は専用の欄が無いため、優待内容の本文と、「優待」を含む適時開示の見出しから拾う。
+
+/** 共通マスタの API（業種名を引くのに使う）。 */
+const DAIWAIR_MASTERS_API = `${DAIWAIR_ORIGIN}/api/v1/public/common/masters`;
 
 export interface YutaiDetail {
   /** 東証 33 業種名 */
@@ -42,22 +46,58 @@ function snippet(text: string, re: RegExp): string | null {
   return s.length > 40 ? s.slice(0, 40) : s;
 }
 
-/** 銘柄詳細ページの HTML から業種・優待の状態・開始年を取る。 */
-export function parseYutaiDetail(html: string): YutaiDetail {
-  const sectorM = html.match(/<li><span>業種<\/span><span>([^<]*)<\/span><\/li>/);
-  const sector = sectorM ? decodeHtmlEntities(sectorM[1]).trim() || null : null;
+function isRecord(v: unknown): v is Record<string, unknown> {
+  return typeof v === "object" && v !== null && !Array.isArray(v);
+}
 
-  const i = html.indexOf('class="product_info"');
-  const j = html.indexOf('class="single_price"');
-  const product = i >= 0 ? stripTags(html.slice(i, j > i ? j : i + 6000)).replace(BOILERPLATE, "") : "";
+function str(v: unknown): string {
+  return typeof v === "string" ? v : "";
+}
+
+/** 業種マスタ（共通マスタ API の mst_business）の応答を「ID → 業種名」にする。形が違えば空。 */
+export function parseSectorMaster(json: unknown): Map<string, string> {
+  const out = new Map<string, string>();
+  const res = isRecord(json) && isRecord(json.resData) ? json.resData : null;
+  const results = res && isRecord(res.results) ? res.results : null;
+  const rows = results && Array.isArray(results.mst_business) ? results.mst_business : [];
+  for (const r of rows) {
+    if (!isRecord(r)) continue;
+    const id = String(r.id ?? "").trim();
+    const name = str(r.name).trim();
+    if (id && name) out.set(id, name);
+  }
+  return out;
+}
+
+/** 優待内容の本文（品名・内容・注記・株数ごとの内容）を 1 つの文章にまとめる。 */
+function productText(res: Record<string, unknown>): string {
+  const lines: string[] = [];
+  for (const p of Array.isArray(res.courtesyProductList) ? res.courtesyProductList : []) {
+    if (!isRecord(p)) continue;
+    lines.push(str(p.itemName), str(p.itemDetail));
+    for (const st of Array.isArray(p.productStockList) ? p.productStockList : []) {
+      if (isRecord(st)) lines.push(`${str(st.stockNum)} ${str(st.detail)}`);
+    }
+    lines.push(str(p.notes));
+  }
+  lines.push(str(res.benefitPoint), str(res.corpNotes));
+  return stripTags(lines.filter((l) => l.trim() !== "").join("\n"));
+}
+
+/**
+ * 銘柄詳細 API の応答から業種・優待の状態・開始年を取る。
+ * @param sectors 業種マスタ（ID → 業種名）。無ければ業種は null
+ */
+export function parseYutaiDetail(json: unknown, sectors: ReadonlyMap<string, string> = new Map()): YutaiDetail {
+  const res = isRecord(json) && isRecord(json.resData) ? json.resData : null;
+  if (!res) throw new Error("銘柄詳細 API の応答に resData がありません");
+
+  const sector = sectors.get(String(res.businessId ?? "").trim()) ?? null;
+  const product = productText(res).replace(BOILERPLATE, "");
 
   // 適時開示（TDnet）の見出しのうち「優待」を含むもの
-  const k = html.indexOf('id="anc05"');
-  const tdnetHtml = k >= 0 ? html.slice(k) : "";
-  const tdnetEnd = tdnetHtml.search(/TD-COM|株主優待積極企業|page top/);
-  const titles = stripTags(tdnetEnd > 0 ? tdnetHtml.slice(0, tdnetEnd) : tdnetHtml.slice(0, 6000))
-    .split("\n")
-    .map((s) => s.trim())
+  const titles = (Array.isArray(res.tdnetList) ? res.tdnetList : [])
+    .map((t) => (isRecord(t) ? str(t.title).trim() : ""))
     .filter((s) => s.includes("優待"));
 
   const sources = [product, ...titles];
@@ -93,12 +133,24 @@ export function parseYutaiDetail(html: string): YutaiDetail {
   return { sector, status, note, since };
 }
 
-/** 詳細ページを 1 枚取る。 */
-export async function fetchYutaiDetail(detailUrl: string): Promise<YutaiDetail> {
-  const res = await fetch(detailUrl, {
-    headers: { "User-Agent": USER_AGENT, Accept: "text/html" },
+/** 業種マスタ（ID → 業種名）を取る。 */
+export async function fetchSectorMaster(): Promise<Map<string, string>> {
+  const res = await fetch(DAIWAIR_MASTERS_API, {
+    method: "POST",
+    headers: { "User-Agent": USER_AGENT, Accept: "application/json", "Content-Type": "application/json" },
+    body: JSON.stringify({ masters: [{ table: "mst_business", options: { sort: "id" } }] }),
     signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return parseYutaiDetail(await res.text());
+  return parseSectorMaster(await res.json());
+}
+
+/** 銘柄詳細を 1 件取る。 */
+export async function fetchYutaiDetail(code: string, sectors: ReadonlyMap<string, string>): Promise<YutaiDetail> {
+  const res = await fetch(yutaiDetailApiUrl(code), {
+    headers: { "User-Agent": USER_AGENT, Accept: "application/json" },
+    signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return parseYutaiDetail(await res.json(), sectors);
 }

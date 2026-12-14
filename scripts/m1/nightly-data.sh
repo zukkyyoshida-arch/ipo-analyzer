@@ -307,6 +307,8 @@ fi
 log "npm run yutai:data"
 if ! npm run yutai:data; then
   log "yutai:data が失敗したが続行する（既存の public/data/yutai/ のまま）"
+  # 続行はするが、気づけるように通知する（2026-12 のサイト移転で一覧が取れなくなり、12 日間気づかなかったため）
+  notify_error "yutai:data が失敗（優待データは前回のまま。大和IR のサイト仕様が変わった可能性）。ログ: ~/Library/Logs/${JOB_NAME}.log"
 fi
 
 # 株主優待の日次更新（今月＋1・今月＋2 の権利月だけ。現在値まわりを日足で取り直し、決算発表予定日は週 1 回更新して除外ルールを再適用）

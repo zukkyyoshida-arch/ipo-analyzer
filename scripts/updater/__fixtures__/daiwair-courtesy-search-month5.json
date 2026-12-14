@@ -1,0 +1,94 @@
+{
+ "appData": {
+  "success": true,
+  "applicationDatetime": "2026-12-14 10:27:32",
+  "message": null,
+  "jwtToken": null,
+  "details": null
+ },
+ "resData": {
+  "totalCount": 42,
+  "items": [
+   {
+    "stockCode": "1377",
+    "jpCorpName": "(株)サカタのタネ",
+    "realYield": 2.03,
+    "dividendYield": 2.03,
+    "benefitYield": null,
+    "per": 17.68,
+    "pbr": 0.99,
+    "divMoneyValue": 418500,
+    "quotadateMonth": [
+     "5"
+    ],
+    "thumbnailImageUrl": null,
+    "benefitIds": [
+     "1",
+     "3",
+     "10"
+    ],
+    "favoriteRegisteredFlg": false
+   },
+   {
+    "stockCode": "138A",
+    "jpCorpName": "光フードサービス(株)",
+    "realYield": 6.8,
+    "dividendYield": 1.36,
+    "benefitYield": 5.44,
+    "per": 22.95,
+    "pbr": 2.22,
+    "divMoneyValue": 147000,
+    "quotadateMonth": [
+     "11",
+     "5"
+    ],
+    "thumbnailImageUrl": null,
+    "benefitIds": [
+     "4"
+    ],
+    "favoriteRegisteredFlg": false
+   },
+   {
+    "stockCode": "189A",
+    "jpCorpName": "(株)Ｄ＆Ｍカンパニー",
+    "realYield": 2.06,
+    "dividendYield": 2.06,
+    "benefitYield": null,
+    "per": 9.09,
+    "pbr": 1.03,
+    "divMoneyValue": 291000,
+    "quotadateMonth": [
+     "11",
+     "5"
+    ],
+    "thumbnailImageUrl": null,
+    "benefitIds": [
+     "10"
+    ],
+    "favoriteRegisteredFlg": false
+   },
+   {
+    "stockCode": "2884",
+    "jpCorpName": "(株)ヨシムラ・フード・ホールディングス",
+    "realYield": 0.0,
+    "dividendYield": 0.0,
+    "benefitYield": null,
+    "per": 8.79,
+    "pbr": 0.99,
+    "divMoneyValue": 154800,
+    "quotadateMonth": [
+     "11",
+     "2",
+     "5",
+     "8"
+    ],
+    "thumbnailImageUrl": "https://shbg.daiwair.co.jp/files01/company/product_stock/image/2884/2884-JC1.jpg",
+    "benefitIds": [
+     "1"
+    ],
+    "favoriteRegisteredFlg": false
+   }
+  ]
+ },
+ "errorData": null
+}
