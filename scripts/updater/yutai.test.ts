@@ -8,7 +8,7 @@ import {
   computeYutaiBaseline,
   coversPreviousMonth,
   parseRightsMonths,
-  parseYutaiListPage,
+  parseYutaiSearchResult,
   sameExceptGeneratedAt,
   serializeYutaiIndexFile,
   serializeYutaiMonthFile,
@@ -16,23 +16,22 @@ import {
   splitYutaiFile,
   summarizePrevMonth,
   toMonthBars,
-  yutaiListPageUrl,
+  yutaiDetailApiUrl,
+  yutaiSearchBody,
   type MonthBar,
   type RawMonthlyQuote,
   type YutaiListRow,
 } from "./yutai";
 
-const fixture = readFileSync(
-  path.join(__dirname, "__fixtures__", "daiwair-yutai-list-month5.html"),
-  "utf-8",
+const fixture: unknown = JSON.parse(
+  readFileSync(path.join(__dirname, "__fixtures__", "daiwair-courtesy-search-month5.json"), "utf-8"),
 );
 
-describe("大和IR 一覧 HTML のパース", () => {
-  const page = parseYutaiListPage(fixture);
+describe("大和IR 優待検索 API のパース", () => {
+  const page = parseYutaiSearchResult(fixture);
 
-  it("行・件数・ページ数を読む", () => {
+  it("行・件数を読む", () => {
     expect(page.totalCount).toBe(42);
-    expect(page.maxPage).toBe(3);
     expect(page.rows.map((r) => r.code)).toEqual(["1377", "138A", "189A", "2884"]);
   });
 
@@ -41,9 +40,9 @@ describe("大和IR 一覧 HTML のパース", () => {
     expect(sakata).toEqual({
       code: "1377",
       name: "サカタのタネ",
-      minInvest: 429500,
+      minInvest: 418500,
       rightsMonths: [5],
-      detailUrl: "https://yutai-guide.daiwair.co.jp/stock/detail/1377",
+      detailUrl: "https://shbg.daiwair.co.jp/app/stock/detail/1377",
     });
     expect(hikari.name).toBe("光フードサービス");
     expect(hikari.rightsMonths).toEqual([5, 11]);
@@ -55,19 +54,44 @@ describe("大和IR 一覧 HTML のパース", () => {
     expect(cleanCompanyName("テスト（株）")).toBe("テスト");
   });
 
-  it("行の無いページでも落ちない", () => {
-    expect(parseYutaiListPage("<html></html>")).toEqual({ rows: [], maxPage: 1, totalCount: null });
+  it("0 件の応答は空の一覧になる", () => {
+    expect(parseYutaiSearchResult({ appData: { success: true }, resData: { totalCount: 0, items: [] } })).toEqual({
+      rows: [],
+      totalCount: 0,
+    });
+  });
+
+  it("応答の形が違えば例外にする（0 件として通さない）", () => {
+    expect(() => parseYutaiSearchResult("<!doctype html>")).toThrow();
+    expect(() => parseYutaiSearchResult({ resData: {} })).toThrow(/resData\.items/);
+    expect(() => parseYutaiSearchResult({ appData: { success: false, message: "エラー" }, resData: null })).toThrow(/エラー/);
+  });
+
+  it("最低投資金額が無い・コードが変な行", () => {
+    const r = parseYutaiSearchResult({
+      resData: {
+        items: [
+          { stockCode: "1234", jpCorpName: "テスト(株)", divMoneyValue: null, quotadateMonth: ["13"] },
+          { stockCode: "", jpCorpName: "コードなし" },
+          null,
+        ],
+      },
+    });
+    expect(r.rows).toEqual([
+      { code: "1234", name: "テスト", minInvest: null, rightsMonths: [], detailUrl: "https://shbg.daiwair.co.jp/app/stock/detail/1234" },
+    ]);
+    expect(r.totalCount).toBeNull();
   });
 
   it("権利月の表記ゆれ", () => {
     expect(parseRightsMonths("3、9月")).toEqual([3, 9]);
     expect(parseRightsMonths("毎月")).toHaveLength(12);
+    expect(parseRightsMonths("12、13")).toEqual([12]);
   });
 
-  it("ページ URL", () => {
-    expect(yutaiListPageUrl(5, 2)).toBe(
-      "https://yutai-guide.daiwair.co.jp/stock?keyword=&month=5&ct_id=&sort_id=&pager=&page=2",
-    );
+  it("API の URL と条件", () => {
+    expect(yutaiSearchBody(5)).toEqual({ quotadateMonth: "5", sortKey: 0 });
+    expect(yutaiDetailApiUrl("138A")).toBe("https://shbg.daiwair.co.jp/api/v1/public/courtesy/138A");
   });
 });
 

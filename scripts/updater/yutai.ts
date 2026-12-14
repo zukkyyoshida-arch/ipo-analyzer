@@ -15,13 +15,18 @@ import type {
 import { prevMonthOf, yutaiListUrl } from "../../src/lib/yutai/types";
 
 // 株主優待の先回り買いデータ（public/data/yutai/index.json と <M>.json）の純関数群。
-// - 大和IR 株主優待ガイドの一覧 HTML のパース
+// - 大和IR 株主優待ガイドの一覧（優待検索 API の JSON）のパース
 // - Yahoo Finance の月足（chart の quotes）を JST の年月へまとめ直す
 // - 権利確定月ごとに「前月の月足」を集計して YutaiFile を組み立てる
 // 通信・ファイル入出力は yutai-main.ts 側で行う。
 
-/** 大和IR のサイト（詳細ページ URL の組み立てに使う）。 */
-export const DAIWAIR_ORIGIN = "https://yutai-guide.daiwair.co.jp";
+/**
+ * 大和IR 株主優待ガイドのサイト。2026-12 に yutai-guide.daiwair.co.jp から移転し、画面は JavaScript で描く形になった
+ * （旧 URL は /app 配下へ転送される）。一覧・詳細は画面が使う公開 API（JSON）から取る。
+ */
+export const DAIWAIR_ORIGIN = "https://shbg.daiwair.co.jp";
+/** 優待検索の API。POST で条件を送ると、合う銘柄が 1 回で全件返る（ページ分けは画面側でしている）。 */
+export const DAIWAIR_SEARCH_API = `${DAIWAIR_ORIGIN}/api/v1/public/courtesy/search`;
 
 /** 集計に使う年数（直近 10 年。実行年を含まない暦年）。 */
 export const YUTAI_YEARS = 10;
@@ -29,7 +34,7 @@ export const YUTAI_YEARS = 10;
 export const YUTAI_RECENT_YEARS = 5;
 
 // ---------------------------------------------------------------------------
-// 一覧 HTML のパース
+// 一覧（優待検索 API の JSON）のパース
 // ---------------------------------------------------------------------------
 
 /** 一覧 1 行ぶん（月足を付ける前）。 */
@@ -41,12 +46,10 @@ export interface YutaiListRow {
   detailUrl: string;
 }
 
-/** 一覧 1 ページのパース結果。 */
-export interface YutaiListPage {
+/** 一覧（権利確定月 1 つぶん）のパース結果。 */
+export interface YutaiListResult {
   rows: YutaiListRow[];
-  /** ページャに出ている最大ページ番号（ページャが無ければ 1） */
-  maxPage: number;
-  /** 「全 42 件」の件数。見つからなければ null */
+  /** API が返した件数（totalCount）。無ければ null */
   totalCount: number | null;
 }
 
@@ -69,16 +72,7 @@ export function decodeHtmlEntities(s: string): string {
   });
 }
 
-/** 「315,000.0円」→ 315000。数字が無ければ null。 */
-function parseYen(s: string | undefined): number | null {
-  if (!s) return null;
-  const m = s.replace(/,/g, "").match(/\d+(?:\.\d+)?/);
-  if (!m) return null;
-  const v = Math.round(Number(m[0]));
-  return Number.isFinite(v) && v > 0 ? v : null;
-}
-
-/** 「5、11月」→ [5, 11]。「毎月」→ 1〜12。 */
+/** 「5、11月」→ [5, 11]。「毎月」→ 1〜12。1〜12 以外の数（API の「随時」= 13 など）は捨てる。 */
 export function parseRightsMonths(s: string): number[] {
   if (s.includes("毎月")) return Array.from({ length: 12 }, (_, i) => i + 1);
   const months = new Set<number>();
@@ -97,43 +91,56 @@ export function cleanCompanyName(raw: string): string {
     .trim();
 }
 
-/** 一覧 1 ページの HTML をパースする（優待利回り・配当利回り・実質利回りは使わないので読まない）。 */
-export function parseYutaiListPage(html: string): YutaiListPage {
-  const rows: YutaiListRow[] = [];
-  const head = /<p><a href="\/stock\/detail\/(\w+)">【(\w+)】(.*?)<\/a><\/p>/g;
-  const heads = [...html.matchAll(head)];
-  for (let i = 0; i < heads.length; i++) {
-    const h = heads[i];
-    // この行の span 群は、次の銘柄名（または末尾）までの範囲にある
-    const start = (h.index ?? 0) + h[0].length;
-    const end = i + 1 < heads.length ? (heads[i + 1].index ?? html.length) : html.length;
-    const body = html.slice(start, end);
-    const span = (label: string): string | undefined => {
-      const m = body.match(new RegExp(`<span>${label}：([^<]*)</span>`));
-      return m ? decodeHtmlEntities(m[1]).trim() : undefined;
-    };
-    const detailCode = h[1];
-    rows.push({
-      code: h[2],
-      name: cleanCompanyName(h[3]),
-      minInvest: parseYen(span("最低投資金額")),
-      rightsMonths: parseRightsMonths(span("権利月") ?? ""),
-      detailUrl: `${DAIWAIR_ORIGIN}/stock/detail/${detailCode}`,
-    });
-  }
-
-  let maxPage = 1;
-  for (const m of html.matchAll(/page=(\d+)/g)) maxPage = Math.max(maxPage, Number(m[1]));
-
-  const countMatch = html.match(/全\s*([\d,]+)\s*件/) ?? html.match(/([\d,]+)\s*件/);
-  const totalCount = countMatch ? Number(countMatch[1].replace(/,/g, "")) : null;
-
-  return { rows, maxPage, totalCount: Number.isFinite(totalCount) ? totalCount : null };
+/** 銘柄詳細ページ（人が見る画面）の URL。 */
+export function yutaiDetailUrl(code: string): string {
+  return `${DAIWAIR_ORIGIN}/app/stock/detail/${encodeURIComponent(code)}`;
 }
 
-/** 権利確定月 M の一覧の N ページ目の URL。 */
-export function yutaiListPageUrl(month: number, page: number): string {
-  return `${yutaiListUrl(month)}&page=${page}`;
+/** 銘柄詳細の API の URL。 */
+export function yutaiDetailApiUrl(code: string): string {
+  return `${DAIWAIR_ORIGIN}/api/v1/public/courtesy/${encodeURIComponent(code)}`;
+}
+
+/** 優待検索 API へ送る条件（権利確定月 M・証券コード順）。 */
+export function yutaiSearchBody(month: number): { quotadateMonth: string; sortKey: number } {
+  return { quotadateMonth: String(month), sortKey: 0 };
+}
+
+function isRecord(v: unknown): v is Record<string, unknown> {
+  return typeof v === "object" && v !== null && !Array.isArray(v);
+}
+
+/**
+ * 優待検索 API の応答をパースする（利回り・PER などは使わないので読まない）。
+ * 応答の形が違う（success が false・items が配列でない）ときは例外にする。
+ * サイトの作りが変わったのに「0 件」として通してしまい、優待データを空で上書きした事故（2026-12-02）を防ぐため。
+ */
+export function parseYutaiSearchResult(json: unknown): YutaiListResult {
+  if (!isRecord(json)) throw new Error("優待検索 API の応答が JSON のオブジェクトではありません");
+  const app = isRecord(json.appData) ? json.appData : null;
+  if (app && app.success === false) {
+    throw new Error(`優待検索 API がエラーを返しました: ${typeof app.message === "string" ? app.message : "（メッセージなし）"}`);
+  }
+  const res = isRecord(json.resData) ? json.resData : null;
+  if (!res || !Array.isArray(res.items)) throw new Error("優待検索 API の応答に resData.items がありません");
+
+  const rows: YutaiListRow[] = [];
+  for (const raw of res.items) {
+    if (!isRecord(raw)) continue;
+    const code = typeof raw.stockCode === "string" ? raw.stockCode.trim() : "";
+    if (!/^\w{4,5}$/.test(code)) continue;
+    const invest = typeof raw.divMoneyValue === "number" && Number.isFinite(raw.divMoneyValue) ? Math.round(raw.divMoneyValue) : 0;
+    const months = Array.isArray(raw.quotadateMonth) ? raw.quotadateMonth.map((m) => String(m)).join("、") : "";
+    rows.push({
+      code,
+      name: cleanCompanyName(typeof raw.jpCorpName === "string" ? raw.jpCorpName : ""),
+      minInvest: invest > 0 ? invest : null,
+      rightsMonths: parseRightsMonths(months),
+      detailUrl: yutaiDetailUrl(code),
+    });
+  }
+  const total = typeof res.totalCount === "number" && Number.isFinite(res.totalCount) ? res.totalCount : null;
+  return { rows, totalCount: total };
 }
 
 // ---------------------------------------------------------------------------

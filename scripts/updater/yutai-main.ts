@@ -14,16 +14,18 @@ import {
   coversPreviousMonth,
   jstDateIso,
   jstParts,
-  parseYutaiListPage,
+  DAIWAIR_SEARCH_API,
+  parseYutaiSearchResult,
   sameExceptGeneratedAt,
   serializeYutaiIndexFile,
   serializeYutaiMonthFile,
   splitYutaiFile,
   toMonthBars,
   uniqueRows,
-  yutaiListPageUrl,
+  yutaiSearchBody,
   type MonthBar,
   type RawMonthlyQuote,
+  type YutaiListResult,
   type YutaiListRow,
   type YutaiMonthList,
 } from "./yutai";
@@ -36,7 +38,8 @@ import { loadExternalData } from "./yutai-external-fetch";
 // 実行: npm run yutai:data （-- --force で当月取得済みでも作り直す）
 //
 // 流れ:
-//   1. 大和IR 株主優待ガイドの一覧を権利確定月 1〜12 で取る（1.5 秒間隔の逐次・3 回リトライ）
+//   1. 大和IR 株主優待ガイドの一覧を権利確定月 1〜12 で取る（優待検索の公開 API。1.5 秒間隔の逐次・3 回リトライ）
+//      全月あわせて極端に少ない・0 件の月があるときは異常とみなし、何も書かずにエラーで終える
 //   2. 全月の銘柄コードをユニークにし、Yahoo Finance の月足（過去 11 年）を取る（400ms 間隔の逐次）
 //      - scripts/updater/.cache/yutai-monthly/<code>.json に同じ暦月（JST）に取ったものがあれば使う
 //      - 無ければ scratch/data-yutai/monthly/<code>.json（手元の既存キャッシュ）が前月まで揃っていれば使う
@@ -48,12 +51,15 @@ import { loadExternalData } from "./yutai-external-fetch";
 //       （yutai-external*.ts。通信は 1 秒間隔・暦月または週のキャッシュ）
 //   4. 権利確定月ごとに前月の月足と日足の成績を集計して yutai/<M>.json と index.json を書く（generatedAt 以外が同じなら書かない）
 //
-// 月足・日足の集計は月末にしか変わらないので、--force 無しのときは yutai/index.json の asOf が今月なら何もしない。
+// 月足・日足の集計は月末にしか変わらないので、--force 無しのときは yutai/index.json の asOf が今月なら何もしない
+// （ただし index.json の件数が全月 0 なら、今月作成済みでも作り直す）。
 // （M1 夜間ジョブ scripts/m1/nightly-data.sh から毎晩呼ばれ、実際に取りに行くのは月の最初の 1 回だけ）
 
 const LIST_INTERVAL_MS = 1500;
 const YAHOO_INTERVAL_MS = 400;
 const LIST_RETRIES = 3;
+/** 全月あわせた銘柄数がこれに満たなければ異常とみなす（通常は約 1,700 銘柄）。 */
+const MIN_LISTED_TOTAL = 500;
 const MONTHLY_CACHE_DIR = path.join(CACHE_DIR, "yutai-monthly");
 const SCRATCH_MONTHLY_DIR = path.join(REPO_ROOT, "scratch", "data-yutai", "monthly");
 
@@ -61,40 +67,38 @@ const yf = new YahooFinance({ suppressNotices: ["yahooSurvey"] });
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/** 一覧ページを 1 枚取る（失敗したら間隔をあけて最大 3 回リトライ）。 */
-async function fetchHtml(url: string): Promise<string> {
+/** 優待検索 API から権利確定月 M の一覧を取る（失敗したら間隔をあけて最大 3 回リトライ）。 */
+async function fetchSearch(month: number): Promise<YutaiListResult> {
   let lastErr: unknown;
   for (let attempt = 1; attempt <= LIST_RETRIES + 1; attempt++) {
     try {
-      const res = await fetch(url, {
-        headers: { "User-Agent": USER_AGENT, Accept: "text/html" },
+      const res = await fetch(DAIWAIR_SEARCH_API, {
+        method: "POST",
+        headers: { "User-Agent": USER_AGENT, Accept: "application/json", "Content-Type": "application/json" },
+        body: JSON.stringify(yutaiSearchBody(month)),
         signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return await res.text();
+      return parseYutaiSearchResult(await res.json());
     } catch (err) {
       lastErr = err;
       if (attempt <= LIST_RETRIES) {
-        console.warn(`  取得失敗（${attempt} 回目）: ${url} — ${(err as Error).message}。リトライします`);
+        console.warn(`  取得失敗（${attempt} 回目）: ${month} 月の一覧 — ${(err as Error).message}。リトライします`);
         await sleep(5000 * attempt);
       }
     }
   }
-  throw new Error(`一覧を取得できませんでした: ${url} — ${(lastErr as Error)?.message}`);
+  throw new Error(`一覧を取得できませんでした: ${month} 月 — ${(lastErr as Error)?.message}`);
 }
 
-/** 権利確定月 M の一覧を全ページ取る。 */
+/** 権利確定月 M の一覧を取る（API は 1 回で全件を返す）。 */
 async function fetchMonthList(month: number): Promise<YutaiListRow[]> {
-  const first = parseYutaiListPage(await fetchHtml(yutaiListPageUrl(month, 1)));
-  const rows = [...first.rows];
-  for (let page = 2; page <= first.maxPage; page++) {
-    await sleep(LIST_INTERVAL_MS);
-    rows.push(...parseYutaiListPage(await fetchHtml(yutaiListPageUrl(month, page))).rows);
-  }
+  const first = await fetchSearch(month);
+  const rows = first.rows;
   const unique = uniqueRows(rows);
   const note =
     first.totalCount !== null && first.totalCount !== unique.length ? `（サイト表記は全 ${first.totalCount} 件）` : "";
-  console.log(`  ${month} 月: ${first.maxPage} ページ・${unique.length} 銘柄${note}`);
+  console.log(`  ${month} 月: ${unique.length} 銘柄${note}`);
   return unique;
 }
 
@@ -182,7 +186,9 @@ async function main(): Promise<void> {
 
   const indexPath = path.join(FILES.yutaiDir, "index.json");
   const existingIndex = await readJson<YutaiIndexFile | null>(indexPath, null);
-  if (!force && existingIndex?.asOf && existingIndex.asOf.slice(0, 7) === jstDateIso(now).slice(0, 7)) {
+  // 今月作成済みでも、中身が空（全月 0 件）なら作り直す（空で書かれた状態から夜間ジョブだけで戻れるようにする）
+  const existingItems = Object.values(existingIndex?.months ?? {}).reduce((n, m) => n + (m?.itemCount ?? 0), 0);
+  if (!force && existingItems > 0 && existingIndex?.asOf && existingIndex.asOf.slice(0, 7) === jstDateIso(now).slice(0, 7)) {
     console.log(`yutai:data スキップ（yutai/index.json は今月 ${existingIndex.asOf} に作成済み。作り直すときは -- --force）`);
     return;
   }
@@ -215,6 +221,17 @@ async function main(): Promise<void> {
         })),
       });
     }
+  }
+
+  // 一覧が極端に少ないときは、サイトの作りが変わった等の異常とみなして何も書かずに終える。
+  // （2026-12-02 に全月 0 件を「正常」として書き込み、優待データが空になった事故の再発防止）
+  const listedTotal = new Set(lists.flatMap((l) => l.rows.map((r) => r.code))).size;
+  const emptyMonths = lists.filter((l) => l.rows.length === 0).map((l) => l.month);
+  if (listedTotal < MIN_LISTED_TOTAL || emptyMonths.length > 0) {
+    throw new Error(
+      `一覧が少なすぎます（全 ${listedTotal} 銘柄・0 件の月: ${emptyMonths.join("・") || "なし"}）。` +
+        "サイトの仕様変更の可能性があるため、既存の優待データは書き換えません",
+    );
   }
 
   // 2. 月足

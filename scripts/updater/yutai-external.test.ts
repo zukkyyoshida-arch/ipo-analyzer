@@ -3,43 +3,54 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import type { YutaiItem, YutaiMonth } from "../../src/lib/yutai/types";
 import { parseYutaiMonthFile } from "../../src/lib/yutai/file";
-import { parseYutaiDetail } from "./yutai-detail";
+import { parseSectorMaster, parseYutaiDetail } from "./yutai-detail";
 import { excelSerialToIso, nextEarningsByCode, parseEarningsXlsx, parseEarningsXlsxLinks } from "./yutai-earnings";
 import { applyExternal, targetMonths } from "./yutai-external";
 import { pickProfitTrend, pickYahooEarningsDate } from "./yutai-yahoo";
 import { serializeYutaiMonthFile } from "./yutai";
 
 const fx = (n: string) => path.join(__dirname, "__fixtures__", n);
-const detailHtml = readFileSync(fx("daiwair-yutai-detail-9553.html"), "utf-8");
+const detailText = readFileSync(fx("daiwair-courtesy-detail-9553.json"), "utf-8");
+const SECTORS = new Map([["33", "サービス業"]]);
+const TDNET_TITLE = "2026年９月期　通期連結業績予想値と実績値との差異に関するお知らせ";
+/** フィクスチャの文字列を置き換えてからパースする。 */
+const detailWith = (from: string, to: string) => {
+  expect(detailText).toContain(from);
+  return parseYutaiDetail(JSON.parse(detailText.replace(from, to)), SECTORS);
+};
 
-describe("大和IR 銘柄詳細ページのパース", () => {
+describe("大和IR 銘柄詳細 API のパース", () => {
   it("業種を取り、注記が無ければ active（「変更の可能性有」は変更扱いにしない）", () => {
-    const d = parseYutaiDetail(detailHtml);
+    const d = parseYutaiDetail(JSON.parse(detailText), SECTORS);
     expect(d.sector).toBe("サービス業");
     expect(d.status).toBe("active");
     expect(d.note).toBeNull();
   });
 
+  it("業種マスタが無ければ業種は null。resData が無ければ例外", () => {
+    expect(parseYutaiDetail(JSON.parse(detailText)).sector).toBeNull();
+    expect(() => parseYutaiDetail({ appData: { success: false } })).toThrow(/resData/);
+  });
+
+  it("業種マスタの応答を ID → 業種名にする", () => {
+    const m = parseSectorMaster({ resData: { results: { mst_business: [{ id: "33", name: "サービス業" }, { id: "", name: "x" }, null] } } });
+    expect([...m]).toEqual([["33", "サービス業"]]);
+    expect(parseSectorMaster(null).size).toBe(0);
+  });
+
   it("優待に関する適時開示の見出しに「廃止」があれば abolished", () => {
-    const html = detailHtml.replace("特定子会社の異動(解散及び清算)に関するお知らせ", "株主優待制度の廃止に関するお知らせ");
-    const d = parseYutaiDetail(html);
+    const d = detailWith(TDNET_TITLE, "株主優待制度の廃止に関するお知らせ");
     expect(d.status).toBe("abolished");
     expect(d.note).toContain("廃止");
   });
 
   it("優待に関する見出しの「拡充」「変更」は changed。優待と関係ない見出しの「変更」は無視", () => {
-    const changed = parseYutaiDetail(detailHtml.replace("特定子会社の異動(解散及び清算)に関するお知らせ", "株主優待制度の一部変更に関するお知らせ"));
-    expect(changed.status).toBe("changed");
-    const other = parseYutaiDetail(detailHtml.replace("特定子会社の異動(解散及び清算)に関するお知らせ", "定款の一部変更に関するお知らせ"));
-    expect(other.status).toBe("active");
+    expect(detailWith(TDNET_TITLE, "株主優待制度の一部変更に関するお知らせ").status).toBe("changed");
+    expect(detailWith(TDNET_TITLE, "定款の一部変更に関するお知らせ").status).toBe("active");
   });
 
   it("優待内容の本文に廃止の注記があれば abolished。開始年は書かれていれば取る", () => {
-    const html = detailHtml.replace(
-      "800株以上",
-      "※2026年3月末をもって株主優待制度を廃止します。2019年に優待制度を導入。<br>800株以上",
-    );
-    const d = parseYutaiDetail(html);
+    const d = detailWith("※優待品の選択方法", "※2026年3月末をもって株主優待制度を廃止します。2019年に優待制度を導入。\\r\\n※優待品の選択方法");
     expect(d.status).toBe("abolished");
     expect(d.since).toBe(2019);
   });

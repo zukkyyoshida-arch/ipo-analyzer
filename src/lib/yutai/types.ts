@@ -289,12 +289,12 @@ export interface YutaiFile {
 /** 出典の表記（画面に出す）。 */
 export const YUTAI_SOURCE = {
   name: "大和IR 株主優待ガイド",
-  url: "https://yutai-guide.daiwair.co.jp/",
+  url: "https://shbg.daiwair.co.jp/app",
 } as const;
 
-/** 権利確定月 M の一覧 URL。 */
+/** 権利確定月 M の一覧（人が見る優待検索の画面）の URL。 */
 export function yutaiListUrl(month: number): string {
-  return `https://yutai-guide.daiwair.co.jp/stock?keyword=&month=${month}&ct_id=&sort_id=&pager=`;
+  return `https://shbg.daiwair.co.jp/app/yutai/search?month=${month}`;
 }
 
 /** 権利確定月 M の前月（1 → 12）。 */
