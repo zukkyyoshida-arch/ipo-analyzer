@@ -1,9 +1,12 @@
 {
-  "generatedAt": "2026-12-14T01:38:55.190Z",
-  "coveredFrom": "2026-06-17",
-  "coveredThrough": "2026-12-13",
+  "generatedAt": "2026-12-15T17:03:21.921Z",
+  "coveredFrom": "2026-06-18",
+  "coveredThrough": "2026-12-14",
   "source": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）。EDINET閲覧（提出）サイトの大量保有報告書・変更報告書をもとに カブレーダー が加工して作成（注目度・並び順は カブレーダー 独自のもので、金融庁が作成したものではありません）",
   "items": [
+    {"code":"155A","name":"情報戦略テクノロジー","docId":"S100ZNRW","submitDate":"2026-12-14","filer":"髙井 淳","holders":2,"formType":"change","ratio":0.6669,"prevRatio":0.6676,"delta":-0.0007,"purpose":"発行会社の創業者かつ代表取締役であり、安定株主として保有しております。／発行会社の代表取締役の資産管理会社であり、安定株主として保有しております。","shares":7176317,"reason":"大量保有者の住所変更","obligationDate":"2026-11-30","listingDate":"2024-03-28"},
+    {"code":"155A","name":"情報戦略テクノロジー","docId":"S100ZNTU","submitDate":"2026-12-14","filer":"髙井 淳","holders":2,"formType":"change","ratio":0.6669,"prevRatio":0.6669,"delta":0,"purpose":"発行会社の創業者かつ代表取締役であり、安定株主として保有しております。／発行会社の代表取締役の資産管理会社であり、安定株主として保有しております。","shares":7176317,"reason":"大量保有者の住所変更","obligationDate":"2026-12-07","listingDate":"2024-03-28"},
+    {"code":"332A","name":"ミーク","docId":"S100ZNDX","submitDate":"2026-12-14","filer":"光通信株式会社","formType":"change","ratio":0.0604,"prevRatio":0.0503,"delta":0.0101,"purpose":"純投資","shares":699600,"reason":"株券等保有割合が1%以上増加したため","obligationDate":"2026-12-07","listingDate":"2025-03-21"},
     {"code":"141A","name":"トライアルホールディングス","docId":"S100ZNID","submitDate":"2026-12-11","filer":"株式会社Heroic investment","holders":2,"formType":"change","ratio":0.6008,"prevRatio":0.6155,"delta":-0.0147,"purpose":"発行会社の役員の資産管理会社であり、安定株主として保有しております。／発行会社の役員及びその親族の資産管理会社であり、安定株主として保有しております。","shares":73874200,"reason":"株券等保有割合の1%以上の減少単体株券等保有割合1%以上の減少","obligationDate":"2026-12-07","listingDate":"2024-03-21"},
     {"code":"189A","name":"D&Mカンパニー","docId":"S100ZNIG","submitDate":"2026-12-11","filer":"株式会社CARPE DIEM","formType":"change","ratio":0.0604,"prevRatio":0.0504,"delta":0.01,"purpose":"純投資。特定の状況は想定されていないが、発行者に対しその時々の状況に応じて適切な助言(重要提案行為等を含む)を行う場合…","shares":140600,"reason":"株券等保有割合が1%以上増加したこと","obligationDate":"2026-12-09","listingDate":"2024-06-11"},
     {"code":"296A","name":"令和アカウンティング・ホールディングス","docId":"S100ZKPD","submitDate":"2026-12-11","filer":"須貝 信","formType":"change","ratio":0.2133,"prevRatio":0.2434,"delta":-0.0301,"purpose":"発行会社の創業者であり、安定株主として保有しております。","shares":8000000,"reason":"株券保有割合が1%以上減少","obligationDate":"2026-12-08","listingDate":"2024-12-23"},
@@ -389,7 +392,6 @@
     {"code":"268A","name":"リガク・ホールディングス","docId":"S100YECV","submitDate":"2026-06-19","filer":"Columbia Management Investment Advisers, LLC","holders":2,"formType":"newSpecial","ratio":0.0856,"prevRatio":null,"delta":null,"purpose":"投資一任契約に基づく純投資","shares":19391400,"reason":"","obligationDate":"2026-06-15","listingDate":"2024-10-25"},
     {"code":"331A","name":"メディックス","docId":"S100YJ3Y","submitDate":"2026-06-19","filer":"小谷中 茂樹","formType":"change","ratio":0.1485,"prevRatio":0.1895,"delta":-0.041,"purpose":"発行会社の創業者であり、安定株主として保有しております。","shares":1200000,"reason":"株式等保有割合が1%以上減少したこと","obligationDate":"2026-06-16","listingDate":"2025-03-19","amendedFrom":"S100YD7Y"},
     {"code":"368A","name":"北里コーポレーション","docId":"S100YDPR","submitDate":"2026-06-19","filer":"野村アセットマネジメント株式会社","holders":2,"formType":"newSpecial","ratio":0.0506,"prevRatio":null,"delta":null,"purpose":"証券業務に係わる商品在庫として保有している。／信託財産の運用として保有している。","shares":2022784,"reason":"","obligationDate":"2026-06-15","listingDate":"2025-06-25"},
-    {"code":"431A","name":"ユーソナー","docId":"S100YDQQ","submitDate":"2026-06-19","filer":"野村證券株式会社","holders":2,"formType":"changeSpecial","ratio":0.0488,"prevRatio":0.0514,"delta":-0.0026,"purpose":"証券業務に係る商品在庫として保有している。／証券業務に係わる商品在庫として保有している。／信託財産の運用として保有している。","shares":424300,"reason":"・野村證券株式会社の株券等保有割合の1%以上の減少・1%以上の重要な契約の締結または変更","obligationDate":"2026-06-15","listingDate":"2025-10-17"},
-    {"code":"198A","name":"PostPrime（ポストプライム）","docId":"S100YB1D","submitDate":"2026-06-17","filer":"サイブリッジ合同会社","formType":"change","ratio":0.4908,"prevRatio":0.198,"delta":0.2928,"purpose":"発行者の株式を保有し資本関係を構築した上で、両者が保有する事業基盤やテクノロジーを活かして事業シナジーを創出し、企業価…","shares":7924500,"reason":"株式等保有割合が1%以上増加","obligationDate":"2026-06-10","listingDate":"2024-06-20"}
+    {"code":"431A","name":"ユーソナー","docId":"S100YDQQ","submitDate":"2026-06-19","filer":"野村證券株式会社","holders":2,"formType":"changeSpecial","ratio":0.0488,"prevRatio":0.0514,"delta":-0.0026,"purpose":"証券業務に係る商品在庫として保有している。／証券業務に係わる商品在庫として保有している。／信託財産の運用として保有している。","shares":424300,"reason":"・野村證券株式会社の株券等保有割合の1%以上の減少・1%以上の重要な契約の締結または変更","obligationDate":"2026-06-15","listingDate":"2025-10-17"}
   ]
 }
