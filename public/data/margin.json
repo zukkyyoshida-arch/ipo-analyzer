@@ -1,283 +1,283 @@
 {
-  "generatedAt": "2026-12-15T17:04:30.592Z",
-  "asOf": "2026-12-14",
-  "sourceUrl": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/20261214_mtall.pdf",
+  "generatedAt": "2026-12-16T17:03:23.046Z",
+  "asOf": "2026-12-15",
+  "sourceUrl": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/20261215_mtall.pdf",
   "items": {
     "5016": {
-      "buy": 15771000,
-      "sell": 1823500,
-      "buyPrev": 15622200,
-      "sellPrev": 1855900
+      "buy": 15825200,
+      "sell": 1910900,
+      "buyPrev": 15771000,
+      "sellPrev": 1823500
     },
     "5537": {
-      "buy": 271000,
-      "sell": 37000,
-      "buyPrev": 297400,
-      "sellPrev": 38000
+      "buy": 271500,
+      "sell": 39400,
+      "buyPrev": 271000,
+      "sellPrev": 37000
     },
     "5858": {
-      "buy": 114400,
+      "buy": 110500,
       "sell": 0,
-      "buyPrev": 112800,
+      "buyPrev": 114400,
       "sellPrev": 0
     },
     "5871": {
-      "buy": 91900,
-      "sell": 2500,
-      "buyPrev": 88500,
-      "sellPrev": 2400
+      "buy": 90200,
+      "sell": 2600,
+      "buyPrev": 91900,
+      "sellPrev": 2500
     },
     "8303": {
-      "buy": 6218500,
-      "sell": 137400,
-      "buyPrev": 6076000,
-      "sellPrev": 141800
+      "buy": 6499800,
+      "sell": 200000,
+      "buyPrev": 6218500,
+      "sellPrev": 137400
     },
     "9023": {
-      "buy": 1446900,
-      "sell": 255300,
-      "buyPrev": 1494900,
-      "sellPrev": 190100
+      "buy": 1404100,
+      "sell": 270000,
+      "buyPrev": 1446900,
+      "sellPrev": 255300
     },
     "130A": {
-      "buy": 476800,
+      "buy": 459000,
       "sell": 0,
-      "buyPrev": 466600,
+      "buyPrev": 476800,
       "sellPrev": 0
     },
     "135A": {
-      "buy": 318000,
-      "sell": 46600,
-      "buyPrev": 322300,
-      "sellPrev": 44900
+      "buy": 319800,
+      "sell": 46100,
+      "buyPrev": 318000,
+      "sellPrev": 46600
     },
     "137A": {
-      "buy": 81300,
+      "buy": 82400,
       "sell": 0,
-      "buyPrev": 77300,
+      "buyPrev": 81300,
       "sellPrev": 0
     },
     "138A": {
-      "buy": 119600,
+      "buy": 119400,
       "sell": 0,
-      "buyPrev": 119800,
+      "buyPrev": 119600,
       "sellPrev": 0
     },
     "141A": {
-      "buy": 781400,
-      "sell": 487600,
-      "buyPrev": 756600,
-      "sellPrev": 500900
+      "buy": 837800,
+      "sell": 462200,
+      "buyPrev": 781400,
+      "sellPrev": 487600
     },
     "142A": {
-      "buy": 240600,
+      "buy": 239900,
       "sell": 0,
-      "buyPrev": 240500,
+      "buyPrev": 240600,
       "sellPrev": 0
     },
     "143A": {
-      "buy": 114600,
+      "buy": 113800,
       "sell": 0,
-      "buyPrev": 115100,
+      "buyPrev": 114600,
       "sellPrev": 0
     },
     "145A": {
-      "buy": 275300,
+      "buy": 275400,
       "sell": 0,
-      "buyPrev": 274400,
+      "buyPrev": 275300,
       "sellPrev": 0
     },
     "146A": {
-      "buy": 588700,
+      "buy": 590200,
       "sell": 0,
-      "buyPrev": 584000,
+      "buyPrev": 588700,
       "sellPrev": 0
     },
     "147A": {
-      "buy": 587700,
-      "sell": 100400,
-      "buyPrev": 582500,
-      "sellPrev": 103800
+      "buy": 584300,
+      "sell": 100300,
+      "buyPrev": 587700,
+      "sellPrev": 100400
     },
     "148A": {
-      "buy": 94800,
+      "buy": 95800,
       "sell": 0,
-      "buyPrev": 94900,
+      "buyPrev": 94800,
       "sellPrev": 0
     },
     "149A": {
-      "buy": 116900,
+      "buy": 116800,
       "sell": 0,
-      "buyPrev": 116300,
+      "buyPrev": 116900,
       "sellPrev": 0
     },
     "150A": {
-      "buy": 383700,
+      "buy": 390100,
       "sell": 0,
-      "buyPrev": 367900,
+      "buyPrev": 383700,
       "sellPrev": 0
     },
     "151A": {
-      "buy": 120900,
+      "buy": 127900,
       "sell": 0,
-      "buyPrev": 120500,
+      "buyPrev": 120900,
       "sellPrev": 0
     },
     "153A": {
-      "buy": 218500,
-      "sell": 56700,
-      "buyPrev": 226400,
-      "sellPrev": 50500
+      "buy": 204600,
+      "sell": 63300,
+      "buyPrev": 218500,
+      "sellPrev": 56700
     },
     "155A": {
-      "buy": 260300,
-      "sell": 12600,
-      "buyPrev": 241400,
-      "sellPrev": 6300
+      "buy": 258100,
+      "sell": 6600,
+      "buyPrev": 260300,
+      "sellPrev": 12600
     },
     "156A": {
-      "buy": 658100,
-      "sell": 4300,
-      "buyPrev": 660400,
-      "sellPrev": 100
+      "buy": 654100,
+      "sell": 800,
+      "buyPrev": 658100,
+      "sellPrev": 4300
     },
     "157A": {
       "buy": 320700,
       "sell": 0,
-      "buyPrev": 322000,
+      "buyPrev": 320700,
       "sellPrev": 0
     },
     "160A": {
-      "buy": 127900,
+      "buy": 121700,
       "sell": 0,
-      "buyPrev": 129900,
+      "buyPrev": 127900,
       "sellPrev": 0
     },
     "168A": {
-      "buy": 24600,
-      "sell": 0,
-      "buyPrev": 24300,
+      "buy": 27700,
+      "sell": 200,
+      "buyPrev": 24600,
       "sellPrev": 0
     },
     "173A": {
-      "buy": 63900,
+      "buy": 62700,
       "sell": 0,
-      "buyPrev": 62600,
+      "buyPrev": 63900,
       "sellPrev": 0
     },
     "175A": {
-      "buy": 171800,
+      "buy": 172400,
       "sell": 0,
-      "buyPrev": 144800,
+      "buyPrev": 171800,
       "sellPrev": 0
     },
     "177A": {
-      "buy": 197900,
+      "buy": 198400,
       "sell": 0,
-      "buyPrev": 195000,
+      "buyPrev": 197900,
       "sellPrev": 0
     },
     "184A": {
-      "buy": 220500,
+      "buy": 222000,
       "sell": 0,
-      "buyPrev": 223200,
+      "buyPrev": 220500,
       "sellPrev": 0
     },
     "186A": {
-      "buy": 4322000,
-      "sell": 3883300,
-      "buyPrev": 4341100,
-      "sellPrev": 3909000
+      "buy": 4353100,
+      "sell": 3857900,
+      "buyPrev": 4322000,
+      "sellPrev": 3883300
     },
     "189A": {
-      "buy": 158600,
+      "buy": 158300,
       "sell": 0,
-      "buyPrev": 160200,
+      "buyPrev": 158600,
       "sellPrev": 0
     },
     "190A": {
-      "buy": 2845600,
+      "buy": 2823800,
       "sell": 0,
-      "buyPrev": 2878100,
+      "buyPrev": 2845600,
       "sellPrev": 0
     },
     "192A": {
-      "buy": 62200,
+      "buy": 62100,
       "sell": 0,
-      "buyPrev": 62000,
+      "buyPrev": 62200,
       "sellPrev": 0
     },
     "194A": {
-      "buy": 227200,
+      "buy": 239500,
       "sell": 0,
-      "buyPrev": 230300,
+      "buyPrev": 227200,
       "sellPrev": 0
     },
     "195A": {
-      "buy": 242700,
+      "buy": 239300,
       "sell": 0,
-      "buyPrev": 244900,
+      "buyPrev": 242700,
       "sellPrev": 0
     },
     "196A": {
-      "buy": 584900,
+      "buy": 580800,
       "sell": 0,
-      "buyPrev": 586100,
+      "buyPrev": 584900,
       "sellPrev": 0
     },
     "197A": {
-      "buy": 1251100,
-      "sell": 153200,
-      "buyPrev": 1257300,
-      "sellPrev": 151000
+      "buy": 1239100,
+      "sell": 154600,
+      "buyPrev": 1251100,
+      "sellPrev": 153200
     },
     "198A": {
-      "buy": 1279800,
+      "buy": 1285200,
       "sell": 0,
-      "buyPrev": 1293800,
+      "buyPrev": 1279800,
       "sellPrev": 0
     },
     "205A": {
-      "buy": 217000,
+      "buy": 216300,
       "sell": 0,
-      "buyPrev": 225200,
+      "buyPrev": 217000,
       "sellPrev": 0
     },
     "206A": {
-      "buy": 1386200,
+      "buy": 1369200,
       "sell": 0,
-      "buyPrev": 1389200,
+      "buyPrev": 1386200,
       "sellPrev": 0
     },
     "211A": {
-      "buy": 65700,
+      "buy": 66000,
       "sell": 0,
-      "buyPrev": 66700,
+      "buyPrev": 65700,
       "sellPrev": 0
     },
     "212A": {
-      "buy": 491700,
-      "sell": 12500,
-      "buyPrev": 480000,
-      "sellPrev": 12400
+      "buy": 498100,
+      "sell": 12700,
+      "buyPrev": 491700,
+      "sellPrev": 12500
     },
     "215A": {
-      "buy": 3637100,
-      "sell": 509300,
-      "buyPrev": 3918100,
-      "sellPrev": 382800
+      "buy": 3627100,
+      "sell": 497600,
+      "buyPrev": 3637100,
+      "sellPrev": 509300
     },
     "218A": {
-      "buy": 817300,
+      "buy": 836800,
       "sell": 0,
-      "buyPrev": 729200,
-      "sellPrev": 3200
+      "buyPrev": 817300,
+      "sellPrev": 0
     },
     "219A": {
-      "buy": 1720700,
-      "sell": 198900,
-      "buyPrev": 1751300,
-      "sellPrev": 189000
+      "buy": 1692100,
+      "sell": 200600,
+      "buyPrev": 1720700,
+      "sellPrev": 198900
     },
     "220A": {
       "buy": 135500,
@@ -286,856 +286,862 @@
       "sellPrev": 0
     },
     "228A": {
-      "buy": 63400,
+      "buy": 62600,
       "sell": 0,
-      "buyPrev": 64300,
+      "buyPrev": 63400,
       "sellPrev": 0
     },
     "241A": {
-      "buy": 275600,
-      "sell": 12300,
-      "buyPrev": 288100,
-      "sellPrev": 12200
+      "buy": 276800,
+      "sell": 12800,
+      "buyPrev": 275600,
+      "sellPrev": 12300
     },
     "244A": {
-      "buy": 155300,
+      "buy": 155000,
       "sell": 0,
-      "buyPrev": 156100,
+      "buyPrev": 155300,
       "sellPrev": 0
     },
     "245A": {
-      "buy": 200100,
+      "buy": 200600,
       "sell": 0,
-      "buyPrev": 199000,
+      "buyPrev": 200100,
       "sellPrev": 0
     },
     "247A": {
-      "buy": 3679600,
-      "sell": 218000,
-      "buyPrev": 3723200,
-      "sellPrev": 217900
+      "buy": 3682700,
+      "sell": 217900,
+      "buyPrev": 3679600,
+      "sellPrev": 218000
     },
     "248A": {
       "buy": 223900,
       "sell": 0,
-      "buyPrev": 222900,
+      "buyPrev": 223900,
       "sellPrev": 0
     },
     "250A": {
-      "buy": 45900,
+      "buy": 46100,
       "sell": 100,
-      "buyPrev": 45800,
-      "sellPrev": 0
+      "buyPrev": 45900,
+      "sellPrev": 100
     },
     "261A": {
-      "buy": 142100,
+      "buy": 142300,
       "sell": 0,
-      "buyPrev": 146500,
+      "buyPrev": 142100,
       "sellPrev": 0
     },
     "262A": {
-      "buy": 520000,
-      "sell": 5600,
-      "buyPrev": 516100,
-      "sellPrev": 4400
+      "buy": 522400,
+      "sell": 6900,
+      "buyPrev": 520000,
+      "sellPrev": 5600
     },
     "264A": {
-      "buy": 724300,
+      "buy": 729500,
       "sell": 0,
-      "buyPrev": 722200,
+      "buyPrev": 724300,
       "sellPrev": 0
     },
     "265A": {
-      "buy": 263200,
+      "buy": 261100,
       "sell": 0,
-      "buyPrev": 265900,
+      "buyPrev": 263200,
       "sellPrev": 0
     },
     "268A": {
-      "buy": 1067400,
-      "sell": 6300,
-      "buyPrev": 1091700,
-      "sellPrev": 1600
+      "buy": 1077300,
+      "sell": 1300,
+      "buyPrev": 1067400,
+      "sellPrev": 6300
     },
     "269A": {
       "buy": 63000,
       "sell": 0,
-      "buyPrev": 62800,
+      "buyPrev": 63000,
       "sellPrev": 0
     },
     "274A": {
-      "buy": 130800,
+      "buy": 129500,
       "sell": 0,
-      "buyPrev": 129700,
+      "buyPrev": 130800,
       "sellPrev": 0
     },
     "276A": {
-      "buy": 194500,
+      "buy": 192600,
       "sell": 0,
-      "buyPrev": 198300,
+      "buyPrev": 194500,
       "sellPrev": 0
     },
     "277A": {
-      "buy": 487000,
+      "buy": 485000,
       "sell": 0,
-      "buyPrev": 493300,
+      "buyPrev": 487000,
       "sellPrev": 0
     },
     "278A": {
-      "buy": 1756300,
-      "sell": 100,
-      "buyPrev": 1681000,
-      "sellPrev": 0
+      "buy": 1764000,
+      "sell": 5200,
+      "buyPrev": 1756300,
+      "sellPrev": 100
     },
     "280A": {
-      "buy": 116500,
+      "buy": 115600,
       "sell": 0,
-      "buyPrev": 117800,
+      "buyPrev": 116500,
       "sellPrev": 0
     },
     "281A": {
-      "buy": 862300,
-      "sell": 13700,
-      "buyPrev": 783100,
-      "sellPrev": 3700
+      "buy": 845000,
+      "sell": 11200,
+      "buyPrev": 862300,
+      "sellPrev": 13700
     },
     "285A": {
-      "buy": 52491000,
-      "sell": 2846800,
-      "buyPrev": 52103300,
-      "sellPrev": 2582200
+      "buy": 53430300,
+      "sell": 2631600,
+      "buyPrev": 52491000,
+      "sellPrev": 2846800
     },
     "286A": {
-      "buy": 1186900,
-      "sell": 157900,
-      "buyPrev": 1188000,
-      "sellPrev": 156100
+      "buy": 1238300,
+      "sell": 154600,
+      "buyPrev": 1186900,
+      "sellPrev": 157900
     },
     "287A": {
-      "buy": 2205900,
+      "buy": 2191500,
       "sell": 0,
-      "buyPrev": 2212700,
+      "buyPrev": 2205900,
       "sellPrev": 0
     },
     "288A": {
-      "buy": 1342800,
+      "buy": 1354200,
       "sell": 0,
-      "buyPrev": 1341100,
+      "buyPrev": 1342800,
       "sellPrev": 0
     },
     "290A": {
-      "buy": 2749000,
+      "buy": 2734700,
       "sell": 0,
-      "buyPrev": 2810500,
+      "buyPrev": 2749000,
       "sellPrev": 0
     },
     "291A": {
-      "buy": 66900,
+      "buy": 67300,
       "sell": 0,
-      "buyPrev": 67600,
+      "buyPrev": 66900,
       "sellPrev": 0
     },
     "296A": {
-      "buy": 314500,
-      "sell": 27700,
-      "buyPrev": 335100,
-      "sellPrev": 29200
+      "buy": 296700,
+      "sell": 27500,
+      "buyPrev": 314500,
+      "sellPrev": 27700
     },
     "297A": {
-      "buy": 300400,
+      "buy": 310500,
       "sell": 0,
-      "buyPrev": 303700,
+      "buyPrev": 300400,
       "sellPrev": 0
     },
     "298A": {
-      "buy": 310100,
+      "buy": 305000,
       "sell": 0,
-      "buyPrev": 309000,
+      "buyPrev": 310100,
       "sellPrev": 0
     },
     "299A": {
-      "buy": 3023000,
-      "sell": 154400,
-      "buyPrev": 3031000,
-      "sellPrev": 152800
+      "buy": 3025200,
+      "sell": 154700,
+      "buyPrev": 3023000,
+      "sellPrev": 154400
     },
     "300A": {
-      "buy": 139400,
+      "buy": 137400,
       "sell": 0,
-      "buyPrev": 139000,
+      "buyPrev": 139400,
       "sellPrev": 0
     },
     "302A": {
-      "buy": 142700,
+      "buy": 139600,
       "sell": 0,
-      "buyPrev": 133500,
+      "buyPrev": 142700,
       "sellPrev": 0
     },
     "303A": {
-      "buy": 70200,
+      "buy": 73300,
       "sell": 0,
-      "buyPrev": 71300,
+      "buyPrev": 70200,
       "sellPrev": 0
     },
     "304A": {
-      "buy": 42600,
+      "buy": 43800,
       "sell": 0,
-      "buyPrev": 42700,
+      "buyPrev": 42600,
       "sellPrev": 0
     },
     "319A": {
-      "buy": 303900,
+      "buy": 303300,
       "sell": 0,
-      "buyPrev": 311000,
+      "buyPrev": 303900,
       "sellPrev": 0
     },
     "323A": {
-      "buy": 190800,
+      "buy": 191300,
       "sell": 0,
-      "buyPrev": 191200,
+      "buyPrev": 190800,
       "sellPrev": 0
     },
     "324A": {
-      "buy": 251000,
-      "sell": 0,
-      "buyPrev": 250300,
-      "sellPrev": 1000
+      "buy": 247400,
+      "sell": 1000,
+      "buyPrev": 251000,
+      "sellPrev": 0
     },
     "325A": {
-      "buy": 1574100,
-      "sell": 139800,
-      "buyPrev": 1588500,
-      "sellPrev": 136300
+      "buy": 1579000,
+      "sell": 142500,
+      "buyPrev": 1574100,
+      "sellPrev": 139800
     },
     "330A": {
-      "buy": 312800,
+      "buy": 315000,
       "sell": 0,
-      "buyPrev": 310000,
+      "buyPrev": 312800,
       "sellPrev": 0
     },
     "331A": {
-      "buy": 306500,
+      "buy": 306300,
       "sell": 0,
       "buyPrev": 306500,
       "sellPrev": 0
     },
     "332A": {
-      "buy": 238400,
-      "sell": 5000,
-      "buyPrev": 244900,
-      "sellPrev": 4700
+      "buy": 237600,
+      "sell": 6400,
+      "buyPrev": 238400,
+      "sellPrev": 5000
     },
     "334A": {
-      "buy": 102600,
+      "buy": 102200,
       "sell": 0,
-      "buyPrev": 102900,
+      "buyPrev": 102600,
       "sellPrev": 0
     },
     "335A": {
-      "buy": 316200,
-      "sell": 37700,
-      "buyPrev": 316800,
+      "buy": 309500,
+      "sell": 37500,
+      "buyPrev": 316200,
       "sellPrev": 37700
     },
     "336A": {
-      "buy": 2141800,
+      "buy": 2144900,
       "sell": 0,
-      "buyPrev": 2198300,
+      "buyPrev": 2141800,
       "sellPrev": 0
     },
     "338A": {
-      "buy": 496500,
-      "sell": 0,
-      "buyPrev": 499400,
+      "buy": 484200,
+      "sell": 1400,
+      "buyPrev": 496500,
       "sellPrev": 0
     },
     "339A": {
-      "buy": 334300,
+      "buy": 339500,
       "sell": 0,
-      "buyPrev": 333100,
+      "buyPrev": 334300,
       "sellPrev": 0
     },
     "340A": {
-      "buy": 478500,
+      "buy": 373700,
       "sell": 0,
-      "buyPrev": 361200,
+      "buyPrev": 478500,
       "sellPrev": 0
     },
     "341A": {
-      "buy": 667200,
-      "sell": 309200,
-      "buyPrev": 656700,
-      "sellPrev": 303400
+      "buy": 644100,
+      "sell": 306400,
+      "buyPrev": 667200,
+      "sellPrev": 309200
     },
     "343A": {
-      "buy": 44700,
+      "buy": 45300,
       "sell": 0,
       "buyPrev": 44700,
       "sellPrev": 0
     },
     "350A": {
-      "buy": 2848400,
-      "sell": 463200,
-      "buyPrev": 2838000,
-      "sellPrev": 467700
+      "buy": 2960900,
+      "sell": 459100,
+      "buyPrev": 2848400,
+      "sellPrev": 463200
     },
     "352A": {
-      "buy": 935900,
+      "buy": 937500,
       "sell": 0,
-      "buyPrev": 935300,
+      "buyPrev": 935900,
       "sellPrev": 0
     },
     "365A": {
-      "buy": 136800,
+      "buy": 136300,
       "sell": 0,
-      "buyPrev": 137200,
+      "buyPrev": 136800,
       "sellPrev": 0
     },
     "366A": {
-      "buy": 370700,
+      "buy": 375800,
       "sell": 0,
-      "buyPrev": 366200,
+      "buyPrev": 370700,
       "sellPrev": 0
     },
     "367A": {
-      "buy": 209300,
+      "buy": 209600,
       "sell": 0,
-      "buyPrev": 203400,
-      "sellPrev": 100
-    },
-    "368A": {
-      "buy": 323600,
-      "sell": 100,
-      "buyPrev": 329600,
+      "buyPrev": 209300,
       "sellPrev": 0
     },
+    "368A": {
+      "buy": 327900,
+      "sell": 100,
+      "buyPrev": 323600,
+      "sellPrev": 100
+    },
     "369A": {
-      "buy": 186500,
+      "buy": 183100,
       "sell": 0,
-      "buyPrev": 182200,
+      "buyPrev": 186500,
       "sellPrev": 0
     },
     "372A": {
-      "buy": 71200,
+      "buy": 71700,
       "sell": 0,
-      "buyPrev": 69300,
+      "buyPrev": 71200,
       "sellPrev": 0
     },
     "373A": {
-      "buy": 255900,
+      "buy": 255700,
       "sell": 0,
-      "buyPrev": 256000,
+      "buyPrev": 255900,
       "sellPrev": 0
     },
     "378A": {
-      "buy": 789800,
+      "buy": 798600,
       "sell": 0,
-      "buyPrev": 787300,
+      "buyPrev": 789800,
       "sellPrev": 0
     },
     "386A": {
-      "buy": 86400,
+      "buy": 89600,
       "sell": 0,
-      "buyPrev": 86100,
+      "buyPrev": 86400,
       "sellPrev": 0
     },
     "387A": {
-      "buy": 53900,
+      "buy": 54400,
       "sell": 0,
-      "buyPrev": 55000,
+      "buyPrev": 53900,
       "sellPrev": 0
     },
     "402A": {
-      "buy": 5996500,
+      "buy": 5950000,
       "sell": 0,
-      "buyPrev": 5902300,
+      "buyPrev": 5996500,
       "sellPrev": 0
     },
     "407A": {
-      "buy": 358800,
+      "buy": 362700,
       "sell": 0,
-      "buyPrev": 353000,
+      "buyPrev": 358800,
       "sellPrev": 0
     },
     "409A": {
-      "buy": 628200,
-      "sell": 125200,
-      "buyPrev": 653400,
-      "sellPrev": 124300
+      "buy": 620000,
+      "sell": 126200,
+      "buyPrev": 628200,
+      "sellPrev": 125200
     },
     "410A": {
-      "buy": 271000,
+      "buy": 271100,
       "sell": 0,
-      "buyPrev": 272300,
+      "buyPrev": 271000,
       "sellPrev": 0
     },
     "414A": {
-      "buy": 493600,
-      "sell": 2000,
-      "buyPrev": 493500,
-      "sellPrev": 1700
+      "buy": 487900,
+      "sell": 2100,
+      "buyPrev": 493600,
+      "sellPrev": 2000
     },
     "421A": {
-      "buy": 242200,
+      "buy": 240500,
       "sell": 0,
-      "buyPrev": 239900,
+      "buyPrev": 242200,
       "sellPrev": 0
     },
     "423A": {
-      "buy": 272800,
+      "buy": 270000,
       "sell": 0,
-      "buyPrev": 267500,
+      "buyPrev": 272800,
       "sellPrev": 0
     },
     "428A": {
-      "buy": 406400,
+      "buy": 408100,
       "sell": 0,
-      "buyPrev": 408300,
+      "buyPrev": 406400,
       "sellPrev": 0
     },
     "429A": {
-      "buy": 928500,
-      "sell": 13900,
-      "buyPrev": 953800,
-      "sellPrev": 14300
+      "buy": 931300,
+      "sell": 13000,
+      "buyPrev": 928500,
+      "sellPrev": 13900
     },
     "431A": {
       "buy": 256200,
       "sell": 0,
-      "buyPrev": 254800,
+      "buyPrev": 256200,
       "sellPrev": 0
     },
     "436A": {
-      "buy": 246700,
+      "buy": 251800,
       "sell": 0,
-      "buyPrev": 249000,
+      "buyPrev": 246700,
       "sellPrev": 0
     },
     "438A": {
-      "buy": 456200,
+      "buy": 463800,
       "sell": 0,
-      "buyPrev": 474900,
+      "buyPrev": 456200,
       "sellPrev": 0
     },
     "441A": {
-      "buy": 1124600,
-      "sell": 70000,
-      "buyPrev": 1218400,
-      "sellPrev": 65700
+      "buy": 1106900,
+      "sell": 65700,
+      "buyPrev": 1124600,
+      "sellPrev": 70000
     },
     "442A": {
-      "buy": 91400,
-      "sell": 0,
-      "buyPrev": 90900,
+      "buy": 90700,
+      "sell": 200,
+      "buyPrev": 91400,
       "sellPrev": 0
     },
     "446A": {
-      "buy": 921000,
-      "sell": 107900,
-      "buyPrev": 905500,
-      "sellPrev": 117500
+      "buy": 895800,
+      "sell": 117300,
+      "buyPrev": 921000,
+      "sellPrev": 107900
     },
     "456A": {
-      "buy": 945600,
-      "sell": 399200,
-      "buyPrev": 970700,
-      "sellPrev": 317000
+      "buy": 955800,
+      "sell": 355900,
+      "buyPrev": 945600,
+      "sellPrev": 399200
     },
     "460A": {
-      "buy": 185700,
-      "sell": 3800,
-      "buyPrev": 166400,
-      "sellPrev": 0
+      "buy": 207200,
+      "sell": 1400,
+      "buyPrev": 185700,
+      "sellPrev": 3800
     },
     "462A": {
-      "buy": 1011800,
-      "sell": 5000,
-      "buyPrev": 1008200,
-      "sellPrev": 2900
+      "buy": 980900,
+      "sell": 2400,
+      "buyPrev": 1011800,
+      "sellPrev": 5000
     },
     "469A": {
-      "buy": 102500,
+      "buy": 102300,
       "sell": 0,
-      "buyPrev": 102200,
+      "buyPrev": 102500,
       "sellPrev": 0
     },
     "471A": {
-      "buy": 727600,
+      "buy": 654400,
       "sell": 0,
-      "buyPrev": 726300,
-      "sellPrev": 600
+      "buyPrev": 727600,
+      "sellPrev": 0
     },
     "472A": {
-      "buy": 1933100,
+      "buy": 1923700,
       "sell": 0,
-      "buyPrev": 1918500,
+      "buyPrev": 1933100,
       "sellPrev": 0
     },
     "475A": {
-      "buy": 49200,
+      "buy": 47000,
       "sell": 0,
-      "buyPrev": 50300,
+      "buyPrev": 49200,
       "sellPrev": 0
     },
     "476A": {
-      "buy": 125900,
+      "buy": 130100,
       "sell": 0,
-      "buyPrev": 127300,
+      "buyPrev": 125900,
       "sellPrev": 0
     },
     "477A": {
-      "buy": 487900,
+      "buy": 489600,
       "sell": 0,
-      "buyPrev": 488300,
+      "buyPrev": 487900,
       "sellPrev": 0
     },
     "478A": {
-      "buy": 712000,
-      "sell": 75400,
-      "buyPrev": 715500,
-      "sellPrev": 75800
+      "buy": 720200,
+      "sell": 74700,
+      "buyPrev": 712000,
+      "sellPrev": 75400
     },
     "479A": {
-      "buy": 381200,
+      "buy": 378100,
       "sell": 0,
-      "buyPrev": 383400,
+      "buyPrev": 381200,
       "sellPrev": 0
     },
     "480A": {
-      "buy": 368500,
+      "buy": 359600,
       "sell": 0,
-      "buyPrev": 356800,
+      "buyPrev": 368500,
       "sellPrev": 0
     },
     "483A": {
-      "buy": 108200,
+      "buy": 112600,
       "sell": 0,
-      "buyPrev": 108000,
+      "buyPrev": 108200,
       "sellPrev": 0
     },
     "485A": {
-      "buy": 4779500,
+      "buy": 4755800,
       "sell": 6100,
-      "buyPrev": 4781500,
+      "buyPrev": 4779500,
       "sellPrev": 6100
     },
     "500A": {
       "buy": 30800,
       "sell": 0,
-      "buyPrev": 30300,
+      "buyPrev": 30800,
       "sellPrev": 0
     },
     "504A": {
-      "buy": 233000,
+      "buy": 235300,
       "sell": 0,
-      "buyPrev": 226700,
+      "buyPrev": 233000,
       "sellPrev": 0
     },
     "505A": {
-      "buy": 118300,
+      "buy": 119900,
       "sell": 0,
-      "buyPrev": 111100,
+      "buyPrev": 118300,
       "sellPrev": 0
     },
     "519A": {
-      "buy": 202200,
+      "buy": 199100,
       "sell": 0,
-      "buyPrev": 209200,
+      "buyPrev": 202200,
       "sellPrev": 0
     },
     "520A": {
-      "buy": 1252400,
+      "buy": 1253000,
       "sell": 0,
-      "buyPrev": 1250700,
+      "buyPrev": 1252400,
       "sellPrev": 0
     },
     "523A": {
-      "buy": 254800,
-      "sell": 112600,
-      "buyPrev": 251900,
-      "sellPrev": 111900
+      "buy": 255000,
+      "sell": 112900,
+      "buyPrev": 254800,
+      "sellPrev": 112600
     },
     "542A": {
-      "buy": 58200,
+      "buy": 60500,
       "sell": 0,
-      "buyPrev": 60300,
+      "buyPrev": 58200,
       "sellPrev": 0
     },
     "543A": {
-      "buy": 17929700,
-      "sell": 686000,
-      "buyPrev": 18715400,
-      "sellPrev": 532400
+      "buy": 17831800,
+      "sell": 753100,
+      "buyPrev": 17929700,
+      "sellPrev": 686000
     },
     "544A": {
-      "buy": 1466000,
-      "sell": 49800,
-      "buyPrev": 1473400,
-      "sellPrev": 47300
+      "buy": 1464200,
+      "sell": 50600,
+      "buyPrev": 1466000,
+      "sellPrev": 49800
     },
     "545A": {
-      "buy": 50200,
+      "buy": 49900,
       "sell": 1000,
-      "buyPrev": 49500,
+      "buyPrev": 50200,
       "sellPrev": 1000
     },
     "546A": {
-      "buy": 714300,
-      "sell": 2100,
-      "buyPrev": 684900,
-      "sellPrev": 2300
+      "buy": 670600,
+      "sell": 2400,
+      "buyPrev": 714300,
+      "sellPrev": 2100
     },
     "547A": {
-      "buy": 16558800,
-      "sell": 45900,
-      "buyPrev": 16657300,
-      "sellPrev": 52100
+      "buy": 15802000,
+      "sell": 55800,
+      "buyPrev": 16558800,
+      "sellPrev": 45900
     },
     "548A": {
-      "buy": 67700,
+      "buy": 67000,
       "sell": 0,
-      "buyPrev": 67100,
+      "buyPrev": 67700,
       "sellPrev": 0
     },
     "549A": {
       "buy": 148300,
       "sell": 0,
-      "buyPrev": 150800,
+      "buyPrev": 148300,
       "sellPrev": 0
     },
     "550A": {
       "buy": 13700,
       "sell": 0,
-      "buyPrev": 15400,
+      "buyPrev": 13700,
       "sellPrev": 0
     },
     "554A": {
-      "buy": 46800,
+      "buy": 46300,
       "sell": 0,
-      "buyPrev": 47800,
+      "buyPrev": 46800,
       "sellPrev": 0
     },
     "556A": {
-      "buy": 101700,
+      "buy": 107100,
       "sell": 0,
-      "buyPrev": 97900,
+      "buyPrev": 101700,
       "sellPrev": 0
     },
     "558A": {
-      "buy": 96900,
+      "buy": 93300,
       "sell": 0,
-      "buyPrev": 97500,
+      "buyPrev": 96900,
       "sellPrev": 0
     },
     "559A": {
-      "buy": 55300,
+      "buy": 54300,
       "sell": 0,
-      "buyPrev": 56400,
+      "buyPrev": 55300,
       "sellPrev": 0
     },
     "575A": {
-      "buy": 89800,
-      "sell": 30700,
-      "buyPrev": 87400,
-      "sellPrev": 25200
+      "buy": 89200,
+      "sell": 30900,
+      "buyPrev": 89800,
+      "sellPrev": 30700
     },
     "581A": {
-      "buy": 1792900,
-      "sell": 113300,
-      "buyPrev": 1778500,
-      "sellPrev": 108000
+      "buy": 1766700,
+      "sell": 109900,
+      "buyPrev": 1792900,
+      "sellPrev": 113300
     },
     "584A": {
-      "buy": 276600,
-      "sell": 56200,
-      "buyPrev": 279700,
-      "sellPrev": 53500
+      "buy": 273100,
+      "sell": 57000,
+      "buyPrev": 276600,
+      "sellPrev": 56200
     },
     "589A": {
-      "buy": 156700,
+      "buy": 157700,
       "sell": 0,
-      "buyPrev": 154200,
+      "buyPrev": 156700,
       "sellPrev": 0
     },
     "590A": {
-      "buy": 481900,
-      "sell": 107100,
-      "buyPrev": 488900,
-      "sellPrev": 100100
+      "buy": 476700,
+      "sell": 102200,
+      "buyPrev": 481900,
+      "sellPrev": 107100
     },
     "593A": {
-      "buy": 3198000,
-      "sell": 1200,
-      "buyPrev": 3158200,
-      "sellPrev": 0
+      "buy": 3161200,
+      "sell": 0,
+      "buyPrev": 3198000,
+      "sellPrev": 1200
     },
     "598A": {
-      "buy": 165600,
+      "buy": 169100,
       "sell": 0,
-      "buyPrev": 165000,
+      "buyPrev": 165600,
       "sellPrev": 0
     },
     "603A": {
-      "buy": 1809300,
-      "sell": 2400,
-      "buyPrev": 1793800,
-      "sellPrev": 0
+      "buy": 1799000,
+      "sell": 0,
+      "buyPrev": 1809300,
+      "sellPrev": 2400
     },
     "604A": {
-      "buy": 1018200,
-      "sell": 0,
-      "buyPrev": 1007200,
+      "buy": 1072300,
+      "sell": 1800,
+      "buyPrev": 1018200,
       "sellPrev": 0
     },
     "607A": {
-      "buy": 1465100,
+      "buy": 1447800,
       "sell": 0,
-      "buyPrev": 1491400,
+      "buyPrev": 1465100,
       "sellPrev": 0
     },
     "618A": {
-      "buy": 482200,
+      "buy": 457300,
       "sell": 0,
-      "buyPrev": 477800,
-      "sellPrev": 200
+      "buyPrev": 482200,
+      "sellPrev": 0
     },
     "619A": {
-      "buy": 1694100,
+      "buy": 1772200,
       "sell": 0,
-      "buyPrev": 1695400,
+      "buyPrev": 1694100,
       "sellPrev": 0
     },
     "621A": {
-      "buy": 375200,
+      "buy": 375800,
       "sell": 0,
-      "buyPrev": 385100,
+      "buyPrev": 375200,
       "sellPrev": 0
     },
     "622A": {
-      "buy": 171900,
+      "buy": 172900,
       "sell": 0,
-      "buyPrev": 168500,
+      "buyPrev": 171900,
       "sellPrev": 0
     },
     "623A": {
-      "buy": 1072100,
+      "buy": 1067200,
       "sell": 0,
-      "buyPrev": 1050400,
+      "buyPrev": 1072100,
       "sellPrev": 0
     },
     "625A": {
-      "buy": 663400,
+      "buy": 663200,
       "sell": 0,
-      "buyPrev": 673200,
+      "buyPrev": 663400,
       "sellPrev": 0
     },
     "627A": {
-      "buy": 657700,
+      "buy": 698600,
       "sell": 300,
-      "buyPrev": 656500,
-      "sellPrev": 0
+      "buyPrev": 657700,
+      "sellPrev": 300
     },
     "634A": {
-      "buy": 203700,
+      "buy": 200900,
       "sell": 0,
-      "buyPrev": 202900,
+      "buyPrev": 203700,
       "sellPrev": 0
     },
     "640A": {
-      "buy": 574600,
+      "buy": 580400,
       "sell": 0,
-      "buyPrev": 577200,
+      "buyPrev": 574600,
       "sellPrev": 0
     },
     "641A": {
-      "buy": 747700,
-      "sell": 69700,
-      "buyPrev": 742000,
-      "sellPrev": 68300
+      "buy": 758500,
+      "sell": 70000,
+      "buyPrev": 747700,
+      "sellPrev": 69700
     },
     "642A": {
-      "buy": 597800,
-      "sell": 33600,
-      "buyPrev": 596200,
-      "sellPrev": 34300
+      "buy": 584200,
+      "sell": 40700,
+      "buyPrev": 597800,
+      "sellPrev": 33600
     },
     "646A": {
-      "buy": 11881600,
+      "buy": 11799700,
       "sell": 2900,
-      "buyPrev": 11876700,
+      "buyPrev": 11881600,
       "sellPrev": 2900
     },
     "648A": {
-      "buy": 544700,
+      "buy": 556000,
       "sell": 0,
-      "buyPrev": 534700,
+      "buyPrev": 544700,
       "sellPrev": 0
     },
     "652A": {
-      "buy": 534600,
+      "buy": 533800,
       "sell": 0,
-      "buyPrev": 535900,
+      "buyPrev": 534600,
       "sellPrev": 0
     },
     "653A": {
-      "buy": 288500,
+      "buy": 289300,
       "sell": 0,
-      "buyPrev": 284600,
+      "buyPrev": 288500,
       "sellPrev": 0
     },
     "656A": {
-      "buy": 336500,
+      "buy": 315100,
       "sell": 0,
-      "buyPrev": 310200,
+      "buyPrev": 336500,
       "sellPrev": 0
     },
     "657A": {
-      "buy": 1322400,
-      "sell": 27000,
-      "buyPrev": 1250500,
-      "sellPrev": 6700
+      "buy": 1785300,
+      "sell": 6200,
+      "buyPrev": 1322400,
+      "sellPrev": 27000
     },
     "658A": {
-      "buy": 625800,
+      "buy": 624100,
       "sell": 0,
-      "buyPrev": 634600,
+      "buyPrev": 625800,
       "sellPrev": 0
     },
     "660A": {
-      "buy": 462600,
+      "buy": 472600,
       "sell": 0,
-      "buyPrev": 421900,
-      "sellPrev": 300
+      "buyPrev": 462600,
+      "sellPrev": 0
     },
     "664A": {
-      "buy": 130400,
+      "buy": 128700,
       "sell": 0,
-      "buyPrev": 132800,
+      "buyPrev": 130400,
       "sellPrev": 0
     },
     "667A": {
-      "buy": 84100,
+      "buy": 86800,
       "sell": 0,
-      "buyPrev": 82300,
+      "buyPrev": 84100,
       "sellPrev": 0
     },
     "669A": {
-      "buy": 1640000,
-      "sell": 31500,
-      "buyPrev": 1230300,
-      "sellPrev": 0
+      "buy": 1282000,
+      "sell": 0,
+      "buyPrev": 1640000,
+      "sellPrev": 31500
     },
     "673A": {
-      "buy": 456900,
-      "sell": 700,
-      "buyPrev": 415800,
-      "sellPrev": 2100
+      "buy": 478900,
+      "sell": 0,
+      "buyPrev": 456900,
+      "sellPrev": 700
     },
     "674A": {
-      "buy": 240800,
-      "sell": 41100,
-      "buyPrev": 173600,
-      "sellPrev": 0
+      "buy": 413900,
+      "sell": 7300,
+      "buyPrev": 240800,
+      "sellPrev": 41100
+    },
+    "676A": {
+      "buy": 151700,
+      "sell": 0,
+      "buyPrev": null,
+      "sellPrev": null
     }
   }
 }
