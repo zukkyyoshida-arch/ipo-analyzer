@@ -5,12 +5,12 @@
     "market": "グロース",
     "name": "エブリー",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 150,
+    "currentPrice": 154,
     "initialPrice": 294,
     "initialVolume": 17187700,
-    "recentVolume": 68700,
+    "recentVolume": 265800,
     "splitFactor": 1
   },
   {
@@ -18,12 +18,12 @@
     "listingDate": "2026-07-29",
     "market": "グロース",
     "name": "アイ・グリッド・ソリューションズ",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 464,
+    "currentPrice": 456,
     "initialPrice": 953,
     "initialVolume": 12313900,
-    "recentVolume": 292600,
+    "recentVolume": 236200,
     "splitFactor": 1
   },
   {
@@ -31,12 +31,12 @@
     "listingDate": "2026-07-29",
     "market": "スタンダード",
     "name": "ビーエイブル",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 950,
+    "currentPrice": 920,
     "initialPrice": 1016,
     "initialVolume": 11864600,
-    "recentVolume": 171700,
+    "recentVolume": 181000,
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-06",
@@ -49,12 +49,12 @@
     "market": "グロース",
     "name": "ティアフォー",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 1598,
+    "currentPrice": 1646,
     "initialPrice": 1009,
     "initialVolume": 19558000,
-    "recentVolume": 1147800,
+    "recentVolume": 1397900,
     "splitFactor": 1
   },
   {
@@ -64,11 +64,11 @@
     "name": "チャットプラス（株）",
     "discovered": true,
     "status": "listed",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
-    "currentPrice": 875,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
+    "currentPrice": 868,
     "initialPrice": 2284,
     "initialVolume": 772200,
-    "recentVolume": 19300,
+    "recentVolume": 10000,
     "splitFactor": 1
   },
   {
@@ -78,12 +78,12 @@
     "name": "ギフティグループ（株） *",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 1165,
+    "currentPrice": 1173,
     "initialPrice": 1070,
     "initialVolume": 106700,
-    "recentVolume": 104800,
+    "recentVolume": 250300,
     "firstEarningsDate": "2027-02-12",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-22",
@@ -97,11 +97,11 @@
     "name": "ネイス（株）",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 865,
+    "currentPrice": 910,
     "initialPrice": 1476,
     "initialVolume": 2184100,
-    "recentVolume": 54300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 23000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -111,11 +111,11 @@
     "name": "LiNKX（株）",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 1728,
+    "currentPrice": 1641,
     "initialPrice": 1075,
     "initialVolume": 5618100,
-    "recentVolume": 88800,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 56400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -125,11 +125,11 @@
     "name": "GO（株）",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 3165,
+    "currentPrice": 3130,
     "initialPrice": 2910,
     "initialVolume": 21592200,
-    "recentVolume": 897200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 815600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-27",
@@ -143,11 +143,11 @@
     "name": "前澤ホールディングス（株） *",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 1984,
+    "currentPrice": 1958,
     "initialPrice": 1721,
     "initialVolume": 109600,
-    "recentVolume": 94200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 85700,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -157,11 +157,11 @@
     "name": "梅乃宿酒造（株）",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 957,
+    "currentPrice": 961,
     "initialPrice": 900,
     "initialVolume": 2477600,
-    "recentVolume": 20000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 13000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-10",
@@ -175,11 +175,11 @@
     "name": "犬猫生活（株）",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 2124,
+    "currentPrice": 2100,
     "initialPrice": 3500,
     "initialVolume": 1669400,
-    "recentVolume": 34300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 7800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -189,11 +189,11 @@
     "name": "SQUEEZE",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 6690,
+    "currentPrice": 6770,
     "initialPrice": 3250,
     "initialVolume": 984600,
-    "recentVolume": 9500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 14200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-08",
@@ -207,11 +207,11 @@
     "name": "バトンズ",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 994,
+    "currentPrice": 1000,
     "initialPrice": 1674,
     "initialVolume": 1389000,
-    "recentVolume": 11000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 4900,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-09-30",
@@ -225,14 +225,14 @@
     "name": "ソフトテックス",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 2248,
+    "currentPrice": 2349,
     "initialPrice": 3200,
     "initialVolume": 1185300,
-    "recentVolume": 1600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 6600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
-      "date": "2026-11-16",
+      "date": "2026-12-17",
       "holder": "株式会社くすりの窓口"
     }
   },
@@ -243,11 +243,11 @@
     "name": "ヒトトヒトホールディングス（株）",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 419,
+    "currentPrice": 428,
     "initialPrice": 422,
     "initialVolume": 5849500,
-    "recentVolume": 26000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 47900,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -257,11 +257,11 @@
     "name": "システムエグゼ",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 850,
+    "currentPrice": 868,
     "initialPrice": 1061,
     "initialVolume": 2057900,
-    "recentVolume": 15800,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 9900,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -271,11 +271,11 @@
     "name": "ビタブリッドジャパン",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 1006,
+    "currentPrice": 1000,
     "initialPrice": 1301,
     "initialVolume": 1505100,
-    "recentVolume": 4700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 10400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -285,11 +285,11 @@
     "name": "ARCHION（株） *",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 268,
+    "currentPrice": 265,
     "initialPrice": 400,
     "initialVolume": 10246600,
-    "recentVolume": 19830700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 27416200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "firstEarningsDate": "2026-11-10"
   },
@@ -300,11 +300,11 @@
     "name": "GMSグループ（株） *",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 252,
+    "currentPrice": 251,
     "initialPrice": 417,
     "initialVolume": 249500,
-    "recentVolume": 294400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 470600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -314,11 +314,11 @@
     "name": "トランヴィア *",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 927,
+    "currentPrice": 936,
     "initialPrice": 988,
     "initialVolume": 219500,
-    "recentVolume": 22900,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 26200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -328,11 +328,11 @@
     "name": "MIRAINIホールディングス（株） *",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 2170,
+    "currentPrice": 2153,
     "initialPrice": 1825,
     "initialVolume": 233300,
-    "recentVolume": 216400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 158000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-20",
@@ -346,12 +346,12 @@
     "name": "ムニノバホールディングス（株） *",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 383,
+    "currentPrice": 387,
     "initialPrice": 453,
     "initialVolume": 0,
-    "recentVolume": 2423500,
+    "recentVolume": 1509200,
     "firstEarningsDate": "2026-11-10",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-09-29",
@@ -365,11 +365,11 @@
     "name": "セイワホールディングス",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 1722,
+    "currentPrice": 1671,
     "initialPrice": 1220,
     "initialVolume": 7132800,
-    "recentVolume": 85100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 77800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-04",
@@ -386,8 +386,8 @@
     "currentPrice": 236,
     "initialPrice": 800,
     "initialVolume": 800000,
-    "recentVolume": 20500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 24800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-16",
@@ -401,11 +401,11 @@
     "name": "ジェイファーマ（株）",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 405,
+    "currentPrice": 417,
     "initialPrice": 809,
     "initialVolume": 989300,
-    "recentVolume": 77100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 122300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -418,8 +418,8 @@
     "currentPrice": 1097,
     "initialPrice": 1757,
     "initialVolume": 1061600,
-    "recentVolume": 45700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 33600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -429,11 +429,11 @@
     "name": "イノバセル（株）",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 424,
+    "currentPrice": 412,
     "initialPrice": 1248,
     "initialVolume": 2819200,
-    "recentVolume": 112000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 108800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -443,11 +443,11 @@
     "name": "ＴＯブックス",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 3150,
+    "currentPrice": 3205,
     "initialPrice": 3595,
     "initialVolume": 579500,
-    "recentVolume": 116600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 11500,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -456,13 +456,13 @@
     "market": "グロース",
     "name": "ルクレ",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 1868,
+    "currentPrice": 1835,
     "splitFactor": 1,
     "initialPrice": 2030,
     "initialVolume": 8217100,
-    "recentVolume": 146400
+    "recentVolume": 49600
   },
   {
     "code": "640A",
@@ -470,13 +470,13 @@
     "market": "グロース",
     "name": "ASNOVA Companies *",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 341,
+    "currentPrice": 340,
     "splitFactor": 1,
     "initialPrice": 355,
     "initialVolume": 46800,
-    "recentVolume": 9100,
+    "recentVolume": 36900,
     "largeHoldingReport": {
       "date": "2026-10-02",
       "holder": "上田 桂司"
@@ -488,13 +488,13 @@
     "market": "プライム",
     "name": "NOK Group（株） *",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 2701,
+    "currentPrice": 2650.5,
     "splitFactor": 1,
     "initialPrice": 3000,
     "initialVolume": 956800,
-    "recentVolume": 555800,
+    "recentVolume": 1735000,
     "firstEarningsDate": "2026-11-11",
     "largeHoldingReport": {
       "date": "2026-11-12",
@@ -507,13 +507,13 @@
     "market": "プライム",
     "name": "キューデンホールディングス（株） *",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 2056.5,
+    "currentPrice": 2032.5,
     "splitFactor": 1,
     "initialPrice": 2066,
     "initialVolume": 2515200,
-    "recentVolume": 1221300,
+    "recentVolume": 2474800,
     "firstEarningsDate": "2026-10-30"
   },
   {
@@ -522,13 +522,13 @@
     "market": "スタンダード",
     "name": "クラサスケミカル（株）",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "status": "listed",
-    "currentPrice": 202.9,
+    "currentPrice": 203.5,
     "initialPrice": 218,
     "initialVolume": 27452300,
-    "recentVolume": 4734400,
+    "recentVolume": 3267300,
     "largeHoldingReport": {
       "date": "2026-10-21",
       "holder": "マサチューセッツ・ファイナンシャル・サービセズ・カンパニー"
@@ -541,11 +541,11 @@
     "name": "レイヤード",
     "discovered": true,
     "status": "listed",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
-    "currentPrice": 1285,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
+    "currentPrice": 1211,
     "initialPrice": 2230,
     "initialVolume": 6271800,
-    "recentVolume": 499200,
+    "recentVolume": 119200,
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-13",
@@ -559,11 +559,11 @@
     "name": "テクノクラフト",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 385,
+    "currentPrice": 388,
     "initialPrice": 620,
     "initialVolume": 1480100,
-    "recentVolume": 35800,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 34300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-09",
@@ -577,11 +577,11 @@
     "name": "ベルテックス",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 390,
+    "currentPrice": 392,
     "initialPrice": 607,
     "initialVolume": 10560600,
-    "recentVolume": 116000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 101400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-09-24",
@@ -595,11 +595,11 @@
     "name": "akippa（株）",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 1030,
+    "currentPrice": 1026,
     "initialPrice": 1244,
     "initialVolume": 12872700,
-    "recentVolume": 197600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 102200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -609,11 +609,11 @@
     "name": "Skyfall",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 945,
+    "currentPrice": 928,
     "initialPrice": 1760,
     "initialVolume": 8707900,
-    "recentVolume": 154400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 137100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-22",
@@ -627,11 +627,11 @@
     "name": "オリバー",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 305,
+    "currentPrice": 312,
     "initialPrice": 302,
     "initialVolume": 2866200,
-    "recentVolume": 703000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 1055700,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-09",
@@ -645,11 +645,11 @@
     "name": "オーディオストック",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 898,
+    "currentPrice": 882,
     "initialPrice": 1554,
     "initialVolume": 9357700,
-    "recentVolume": 46800,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 25800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-20",
@@ -663,11 +663,11 @@
     "name": "KOMPEITO",
     "discovered": true,
     "status": "listed",
-    "currentPrice": 1723,
+    "currentPrice": 1720,
     "initialPrice": 1480,
     "initialVolume": 5871700,
-    "recentVolume": 301900,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 156700,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-22",
@@ -676,38 +676,38 @@
   },
   {
     "code": "244A",
-    "currentPrice": 1132,
+    "currentPrice": 1159,
     "initialPrice": 1841,
     "initialVolume": 3603100,
-    "recentVolume": 400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 1600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "245A",
-    "currentPrice": 2431,
+    "currentPrice": 2434,
     "initialPrice": 2700,
     "initialVolume": 2127400,
-    "recentVolume": 2200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 3400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "248A",
-    "currentPrice": 711,
+    "currentPrice": 707,
     "initialPrice": 2210,
     "initialVolume": 1041500,
-    "recentVolume": 2200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 2000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "247A",
-    "currentPrice": 326,
+    "currentPrice": 324,
     "initialPrice": 2514,
     "initialVolume": 3089600,
-    "recentVolume": 1429100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 886900,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 5,
     "largeHoldingReport": {
       "date": "2026-10-06",
@@ -716,11 +716,11 @@
   },
   {
     "code": "250A",
-    "currentPrice": 1529,
+    "currentPrice": 1533,
     "initialPrice": 1760,
     "initialVolume": 1562800,
-    "recentVolume": 17900,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 17200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-30",
@@ -729,24 +729,24 @@
   },
   {
     "code": "260A",
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "261A",
-    "currentPrice": 1711,
+    "currentPrice": 1717,
     "initialPrice": 1341,
     "initialVolume": 1543200,
-    "recentVolume": 17400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 12500,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "262A",
-    "currentPrice": 1360,
+    "currentPrice": 1366,
     "initialPrice": 2038,
     "initialVolume": 14971900,
-    "recentVolume": 248500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 237800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-07",
@@ -755,31 +755,31 @@
   },
   {
     "code": "264A",
-    "currentPrice": 178,
+    "currentPrice": 180,
     "initialPrice": 761,
     "initialVolume": 9411000,
-    "recentVolume": 21500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 40300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "9023",
-    "currentPrice": 1447.5,
+    "currentPrice": 1438,
     "initialPrice": 1630,
     "initialVolume": 173716800,
-    "recentVolume": 1266100,
+    "recentVolume": 1895300,
     "firstEarningsDate": "2027-02-03",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "268A",
-    "currentPrice": 1384,
+    "currentPrice": 1400,
     "initialPrice": 1205,
     "initialVolume": 38099000,
-    "recentVolume": 1420100,
+    "recentVolume": 2331400,
     "firstEarningsDate": "2027-02-12",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-19",
@@ -788,38 +788,38 @@
   },
   {
     "code": "265A",
-    "currentPrice": 584,
+    "currentPrice": 573,
     "initialPrice": 1128,
     "initialVolume": 4376000,
-    "recentVolume": 73000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 42600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "269A",
-    "currentPrice": 2184,
+    "currentPrice": 2194,
     "initialPrice": 2285,
     "initialVolume": 1660200,
-    "recentVolume": 4900,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "274A",
-    "currentPrice": 1983,
+    "currentPrice": 1997,
     "initialPrice": 3060,
     "initialVolume": 1137500,
-    "recentVolume": 13200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 10800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "276A",
-    "currentPrice": 3110,
+    "currentPrice": 3150,
     "initialPrice": 1250,
     "initialVolume": 4753600,
-    "recentVolume": 25400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 28400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-26",
@@ -828,29 +828,29 @@
   },
   {
     "code": "277A",
-    "currentPrice": 1570,
+    "currentPrice": 1576,
     "initialPrice": 5600,
     "initialVolume": 1813900,
-    "recentVolume": 91500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 96000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 5
   },
   {
     "code": "278A",
-    "currentPrice": 5180,
+    "currentPrice": 5080,
     "initialPrice": 2162,
     "initialVolume": 2682300,
-    "recentVolume": 730600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 494300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 2
   },
   {
     "code": "280A",
-    "currentPrice": 742,
+    "currentPrice": 735,
     "initialPrice": 2128,
     "initialVolume": 2093200,
-    "recentVolume": 16200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 16100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-16",
@@ -859,11 +859,11 @@
   },
   {
     "code": "281A",
-    "currentPrice": 402,
+    "currentPrice": 425,
     "initialPrice": 993,
     "initialVolume": 2023900,
-    "recentVolume": 280100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 720100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-09",
@@ -872,11 +872,11 @@
   },
   {
     "code": "286A",
-    "currentPrice": 789,
+    "currentPrice": 765,
     "initialPrice": 975,
     "initialVolume": 5152300,
-    "recentVolume": 42600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 60500,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-06",
@@ -888,36 +888,36 @@
     "currentPrice": 72,
     "initialPrice": 426,
     "initialVolume": 22883800,
-    "recentVolume": 22200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 37200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "287A",
-    "currentPrice": 1057,
+    "currentPrice": 1053,
     "initialPrice": 885,
     "initialVolume": 14854500,
-    "recentVolume": 178000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 184700,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "291A",
-    "currentPrice": 1931,
+    "currentPrice": 1950,
     "initialPrice": 4840,
     "initialVolume": 2560600,
-    "recentVolume": 1500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 1300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "285A",
-    "currentPrice": 9690,
+    "currentPrice": 9623,
     "initialPrice": 1440,
     "initialVolume": 58604900,
-    "recentVolume": 175465700,
+    "recentVolume": 165043000,
     "firstEarningsDate": "2026-10-30",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 3,
     "largeHoldingReport": {
       "date": "2026-12-03",
@@ -926,11 +926,11 @@
   },
   {
     "code": "290A",
-    "currentPrice": 765,
+    "currentPrice": 787,
     "initialPrice": 736,
     "initialVolume": 13498000,
-    "recentVolume": 1212600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 881300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-16",
@@ -939,11 +939,11 @@
   },
   {
     "code": "299A",
-    "currentPrice": 942,
+    "currentPrice": 944,
     "initialPrice": 1001,
     "initialVolume": 5606400,
-    "recentVolume": 51700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 81000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-12",
@@ -952,11 +952,11 @@
   },
   {
     "code": "296A",
-    "currentPrice": 852,
+    "currentPrice": 915,
     "initialPrice": 521,
     "initialVolume": 7028900,
-    "recentVolume": 54400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 259200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-11",
@@ -965,29 +965,29 @@
   },
   {
     "code": "297A",
-    "currentPrice": 194,
+    "currentPrice": 195,
     "initialPrice": 201,
     "initialVolume": 12613900,
-    "recentVolume": 104600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 60600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "300A",
-    "currentPrice": 2548,
+    "currentPrice": 2596,
     "initialPrice": 960,
     "initialVolume": 991600,
-    "recentVolume": 11800,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 13400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "298A",
-    "currentPrice": 284,
+    "currentPrice": 268,
     "initialPrice": 700,
     "initialVolume": 2670200,
-    "recentVolume": 60400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 8500,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -995,53 +995,53 @@
     "currentPrice": 510,
     "initialPrice": 1036,
     "initialVolume": 6419800,
-    "recentVolume": 8600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 4500,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "304A",
-    "currentPrice": 1840,
+    "currentPrice": 1835,
     "initialPrice": 3640,
     "initialVolume": 1386500,
-    "recentVolume": 200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "302A",
-    "currentPrice": 435,
+    "currentPrice": 424,
     "initialPrice": 3325,
     "initialVolume": 2570200,
-    "recentVolume": 2100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 2200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 2
   },
   {
     "code": "319A",
-    "currentPrice": 18080,
+    "currentPrice": 18730,
     "initialPrice": 2700,
     "initialVolume": 3867500,
-    "recentVolume": 71200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 77500,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "323A",
-    "currentPrice": 297,
+    "currentPrice": 299,
     "initialPrice": 1178,
     "initialVolume": 3074900,
-    "recentVolume": 4000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 3200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "324A",
-    "currentPrice": 521,
+    "currentPrice": 529,
     "initialPrice": 1550,
     "initialVolume": 5478200,
-    "recentVolume": 80100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 67100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-09-28",
@@ -1050,11 +1050,11 @@
   },
   {
     "code": "325A",
-    "currentPrice": 958,
+    "currentPrice": 956,
     "initialPrice": 2600,
     "initialVolume": 7900400,
-    "recentVolume": 117700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 108400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 3,
     "largeHoldingReport": {
       "date": "2026-12-07",
@@ -1063,20 +1063,20 @@
   },
   {
     "code": "330A",
-    "currentPrice": 343,
+    "currentPrice": 341,
     "initialPrice": 1026,
     "initialVolume": 5063100,
-    "recentVolume": 15000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 6400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "331A",
-    "currentPrice": 440,
+    "currentPrice": 439,
     "initialPrice": 760,
     "initialVolume": 1782100,
-    "recentVolume": 3200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 6600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-20",
@@ -1085,21 +1085,21 @@
   },
   {
     "code": "5016",
-    "currentPrice": 1940,
+    "currentPrice": 1955,
     "initialPrice": 843,
     "initialVolume": 175980400,
-    "recentVolume": 18700600,
+    "recentVolume": 25157000,
     "firstEarningsDate": "2027-02-09",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "332A",
-    "currentPrice": 1040,
+    "currentPrice": 1036,
     "initialPrice": 845,
     "initialVolume": 4069800,
-    "recentVolume": 24200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 17400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-14",
@@ -1108,20 +1108,20 @@
   },
   {
     "code": "335A",
-    "currentPrice": 291,
+    "currentPrice": 288,
     "initialPrice": 661,
     "initialVolume": 3128100,
-    "recentVolume": 3800,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 12000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "334A",
-    "currentPrice": 925,
+    "currentPrice": 915,
     "initialPrice": 3040,
     "initialVolume": 2939100,
-    "recentVolume": 300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 6400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 2,
     "largeHoldingReport": {
       "date": "2026-11-26",
@@ -1130,11 +1130,11 @@
   },
   {
     "code": "338A",
-    "currentPrice": 3935,
+    "currentPrice": 4195,
     "initialPrice": 5000,
     "initialVolume": 1029900,
-    "recentVolume": 310800,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 412700,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 2,
     "largeHoldingReport": {
       "date": "2026-10-09",
@@ -1143,11 +1143,11 @@
   },
   {
     "code": "336A",
-    "currentPrice": 1168,
+    "currentPrice": 1213,
     "initialPrice": 1530,
     "initialVolume": 14328400,
-    "recentVolume": 634400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 636000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-09-25",
@@ -1156,20 +1156,20 @@
   },
   {
     "code": "339A",
-    "currentPrice": 692,
+    "currentPrice": 690,
     "initialPrice": 1980,
     "initialVolume": 953600,
-    "recentVolume": 28700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 17000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "341A",
-    "currentPrice": 827,
+    "currentPrice": 793,
     "initialPrice": 871,
     "initialVolume": 5892900,
-    "recentVolume": 162200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 212800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-22",
@@ -1178,65 +1178,65 @@
   },
   {
     "code": "340A",
-    "currentPrice": 223,
+    "currentPrice": 224,
     "initialPrice": 2030,
     "initialVolume": 2664600,
-    "recentVolume": 11400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 17300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 3
   },
   {
     "code": "343A",
-    "currentPrice": 1094,
+    "currentPrice": 1061,
     "initialPrice": 864,
     "initialVolume": 1221800,
-    "recentVolume": 3400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 19500,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "350A",
-    "currentPrice": 494,
+    "currentPrice": 484,
     "initialPrice": 5310,
     "initialVolume": 4511000,
-    "recentVolume": 515100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 332000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 6
   },
   {
     "code": "352A",
-    "currentPrice": 490,
+    "currentPrice": 487,
     "initialPrice": 1280,
     "initialVolume": 1393700,
-    "recentVolume": 7700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 1800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "365A",
-    "currentPrice": 701,
+    "currentPrice": 704,
     "initialPrice": 765,
     "initialVolume": 9330000,
-    "recentVolume": 7700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 11000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "366A",
-    "currentPrice": 1013,
+    "currentPrice": 1019,
     "initialPrice": 3300,
     "initialVolume": 7672600,
-    "recentVolume": 15400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 10600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 2
   },
   {
     "code": "367A",
-    "currentPrice": 3625,
+    "currentPrice": 3650,
     "initialPrice": 2013,
     "initialVolume": 2890500,
-    "recentVolume": 29400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 44900,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-02",
@@ -1245,11 +1245,11 @@
   },
   {
     "code": "368A",
-    "currentPrice": 1339,
+    "currentPrice": 1342,
     "initialPrice": 2001,
     "initialVolume": 18501500,
-    "recentVolume": 81100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 54500,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-06",
@@ -1258,11 +1258,11 @@
   },
   {
     "code": "369A",
-    "currentPrice": 2248,
+    "currentPrice": 2244,
     "initialPrice": 2547,
     "initialVolume": 8250800,
-    "recentVolume": 15300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 20600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-23",
@@ -1271,38 +1271,38 @@
   },
   {
     "code": "372A",
-    "currentPrice": 6200,
+    "currentPrice": 6280,
     "initialPrice": 5730,
     "initialVolume": 1929200,
-    "recentVolume": 5400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 3900,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "373A",
-    "currentPrice": 1303,
+    "currentPrice": 1297,
     "initialPrice": 3200,
     "initialVolume": 1102600,
-    "recentVolume": 5400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 4100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "378A",
-    "currentPrice": 572,
+    "currentPrice": 574,
     "initialPrice": 2166,
     "initialVolume": 7401700,
-    "recentVolume": 80300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 43300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 2
   },
   {
     "code": "386A",
-    "currentPrice": 1100,
+    "currentPrice": 1111,
     "initialPrice": 2531,
     "initialVolume": 7548700,
-    "recentVolume": 9100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 6300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-12",
@@ -1311,11 +1311,11 @@
   },
   {
     "code": "387A",
-    "currentPrice": 703,
+    "currentPrice": 708,
     "initialPrice": 5200,
     "initialVolume": 634300,
-    "recentVolume": 5500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 7400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-24",
@@ -1324,11 +1324,11 @@
   },
   {
     "code": "402A",
-    "currentPrice": 166,
+    "currentPrice": 162,
     "initialPrice": 751,
     "initialVolume": 35363600,
-    "recentVolume": 1443900,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 981300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-08",
@@ -1337,20 +1337,20 @@
   },
   {
     "code": "409A",
-    "currentPrice": 972,
+    "currentPrice": 971,
     "initialPrice": 1863,
     "initialVolume": 34834100,
-    "recentVolume": 211200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 235000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "410A",
-    "currentPrice": 1429,
+    "currentPrice": 1415,
     "initialPrice": 2131,
     "initialVolume": 4212000,
-    "recentVolume": 31400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 16700,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-08",
@@ -1359,11 +1359,11 @@
   },
   {
     "code": "407A",
-    "currentPrice": 716,
+    "currentPrice": 703,
     "initialPrice": 1385,
     "initialVolume": 3254800,
-    "recentVolume": 57600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 80900,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-05",
@@ -1372,29 +1372,29 @@
   },
   {
     "code": "414A",
-    "currentPrice": 700,
+    "currentPrice": 703,
     "initialPrice": 1533,
     "initialVolume": 4638600,
-    "recentVolume": 40300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 124000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "421A",
-    "currentPrice": 3475,
+    "currentPrice": 3550,
     "initialPrice": 2502,
     "initialVolume": 3098000,
-    "recentVolume": 50900,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 26600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "428A",
-    "currentPrice": 1397,
+    "currentPrice": 1430,
     "initialPrice": 675,
     "initialVolume": 1831300,
-    "recentVolume": 50000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 145500,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-16",
@@ -1406,18 +1406,18 @@
     "currentPrice": 291,
     "initialPrice": 374,
     "initialVolume": 28201500,
-    "recentVolume": 18500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 12500,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "429A",
-    "currentPrice": 2863,
+    "currentPrice": 2843,
     "initialPrice": 3570,
     "initialVolume": 31187700,
-    "recentVolume": 560400,
+    "recentVolume": 636400,
     "firstEarningsDate": "2026-11-11",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-18",
@@ -1426,11 +1426,11 @@
   },
   {
     "code": "431A",
-    "currentPrice": 1993,
+    "currentPrice": 1983,
     "initialPrice": 2350,
     "initialVolume": 5651800,
-    "recentVolume": 39700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 25700,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-10-02",
@@ -1439,11 +1439,11 @@
   },
   {
     "code": "436A",
-    "currentPrice": 1539,
+    "currentPrice": 1557,
     "initialPrice": 1914,
     "initialVolume": 9042700,
-    "recentVolume": 46000,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 60800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-11",
@@ -1452,20 +1452,20 @@
   },
   {
     "code": "438A",
-    "currentPrice": 561,
+    "currentPrice": 563,
     "initialPrice": 1560,
     "initialVolume": 8502800,
-    "recentVolume": 141600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 74800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "441A",
-    "currentPrice": 220,
+    "currentPrice": 214,
     "initialPrice": 750,
     "initialVolume": 1300000,
-    "recentVolume": 270300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 218600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 2,
     "largeHoldingReport": {
       "date": "2026-12-16",
@@ -1474,20 +1474,20 @@
   },
   {
     "code": "442A",
-    "currentPrice": 697,
+    "currentPrice": 696,
     "initialPrice": 3270,
     "initialVolume": 632500,
-    "recentVolume": 1300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 2900,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "446A",
-    "currentPrice": 3225,
+    "currentPrice": 3200,
     "initialPrice": 1200,
     "initialVolume": 15199400,
-    "recentVolume": 783700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 527900,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-25",
@@ -1496,47 +1496,47 @@
   },
   {
     "code": "456A",
-    "currentPrice": 1806,
+    "currentPrice": 1929,
     "initialPrice": 3440,
     "initialVolume": 4843800,
-    "recentVolume": 532600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 954100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 4
   },
   {
     "code": "460A",
-    "currentPrice": 1405,
+    "currentPrice": 1420,
     "initialPrice": 1655,
     "initialVolume": 5436200,
-    "recentVolume": 93500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 71000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "462A",
-    "currentPrice": 126,
+    "currentPrice": 128,
     "initialPrice": 883,
     "initialVolume": 5893900,
-    "recentVolume": 197100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 281400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "469A",
-    "currentPrice": 889,
+    "currentPrice": 890,
     "initialPrice": 3000,
     "initialVolume": 2014800,
-    "recentVolume": 5800,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 2000,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "5537",
-    "currentPrice": 3110,
+    "currentPrice": 3145,
     "initialPrice": 1850,
     "initialVolume": 4255900,
-    "recentVolume": 41400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 45400,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-07",
@@ -1545,11 +1545,11 @@
   },
   {
     "code": "471A",
-    "currentPrice": 1404,
+    "currentPrice": 1410,
     "initialPrice": 1406,
     "initialVolume": 5605200,
-    "recentVolume": 302500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 258300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-04",
@@ -1558,30 +1558,30 @@
   },
   {
     "code": "8303",
-    "currentPrice": 1465,
+    "currentPrice": 1459.5,
     "initialPrice": 1586,
     "initialVolume": 0,
-    "recentVolume": 3052500,
+    "recentVolume": 3710700,
     "firstEarningsDate": "2026-11-02",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "472A",
-    "currentPrice": 458,
+    "currentPrice": 450,
     "initialPrice": 751,
     "initialVolume": 4034500,
-    "recentVolume": 126500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 67800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "475A",
-    "currentPrice": 427,
+    "currentPrice": 426,
     "initialPrice": 1090,
     "initialVolume": 3019400,
-    "recentVolume": 27700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 8600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-12-03",
@@ -1590,11 +1590,11 @@
   },
   {
     "code": "476A",
-    "currentPrice": 2490,
+    "currentPrice": 2473,
     "initialPrice": 2980,
     "initialVolume": 3059900,
-    "recentVolume": 6100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 17600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-09",
@@ -1603,11 +1603,11 @@
   },
   {
     "code": "485A",
-    "currentPrice": 1538,
+    "currentPrice": 1549,
     "initialPrice": 1130,
     "initialVolume": 10956900,
-    "recentVolume": 2237700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 2397100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 3,
     "largeHoldingReport": {
       "date": "2026-09-29",
@@ -1619,26 +1619,26 @@
     "currentPrice": 482,
     "initialPrice": 935,
     "initialVolume": 13207900,
-    "recentVolume": 12600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 13100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "483A",
-    "currentPrice": 1910,
+    "currentPrice": 1920,
     "initialPrice": 2904,
     "initialVolume": 2858800,
-    "recentVolume": 3800,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 4600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "478A",
-    "currentPrice": 656,
+    "currentPrice": 662,
     "initialPrice": 1344,
     "initialVolume": 8387800,
-    "recentVolume": 43600,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 32300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1,
     "largeHoldingReport": {
       "date": "2026-11-20",
@@ -1647,20 +1647,20 @@
   },
   {
     "code": "479A",
-    "currentPrice": 1072,
+    "currentPrice": 1077,
     "initialPrice": 1875,
     "initialVolume": 3136000,
-    "recentVolume": 38800,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 47200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
     "code": "480A",
-    "currentPrice": 873,
+    "currentPrice": 863,
     "initialPrice": 1400,
     "initialVolume": 5745900,
-    "recentVolume": 9500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 10700,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "splitFactor": 1
   },
   {
@@ -1669,13 +1669,13 @@
     "market": "グロース",
     "name": "Allganize Holdings（株）",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 1034,
+    "currentPrice": 1056,
     "splitFactor": 1,
     "initialPrice": 1351,
     "initialVolume": 4775700,
-    "recentVolume": 98100,
+    "recentVolume": 119700,
     "largeHoldingReport": {
       "date": "2026-11-11",
       "holder": "LEE CHANGSU"
@@ -1687,13 +1687,13 @@
     "market": "グロース",
     "name": "MabGenesis",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 440,
+    "currentPrice": 410,
     "splitFactor": 1,
     "initialPrice": 763,
     "initialVolume": 1632400,
-    "recentVolume": 39400,
+    "recentVolume": 104000,
     "largeHoldingReport": {
       "date": "2026-11-27",
       "holder": "五内川 拡史"
@@ -1705,13 +1705,13 @@
     "market": "グロース",
     "name": "トグルホールディングス（株）",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 3765,
+    "currentPrice": 3945,
     "splitFactor": 1,
     "initialPrice": 3760,
     "initialVolume": 2003700,
-    "recentVolume": 56100,
+    "recentVolume": 118500,
     "largeHoldingReport": {
       "date": "2026-11-09",
       "holder": "伊藤 嘉盛"
@@ -1723,12 +1723,12 @@
       "date": "2026-12-09",
       "holder": "光通信株式会社"
     },
-    "updatedAt": "2026-12-17T17:02:22.525Z",
-    "currentPrice": 1585,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
+    "currentPrice": 1630,
     "splitFactor": 1,
     "initialPrice": 2160,
     "initialVolume": 3801100,
-    "recentVolume": 18300
+    "recentVolume": 10800
   },
   {
     "code": "220A",
@@ -1736,12 +1736,12 @@
       "date": "2026-09-28",
       "holder": "光通信株式会社"
     },
-    "updatedAt": "2026-12-17T17:02:22.525Z",
-    "currentPrice": 972,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
+    "currentPrice": 975,
     "splitFactor": 1,
     "initialPrice": 1190,
     "initialVolume": 8184800,
-    "recentVolume": 2900
+    "recentVolume": 900
   },
   {
     "code": "658A",
@@ -1749,13 +1749,13 @@
     "market": "グロース",
     "name": "estie",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 599,
+    "currentPrice": 597,
     "splitFactor": 1,
     "initialPrice": 1015,
     "initialVolume": 1624700,
-    "recentVolume": 148700,
+    "recentVolume": 121300,
     "largeHoldingReport": {
       "date": "2026-11-20",
       "holder": "SMBC日興証券株式会社"
@@ -1767,30 +1767,30 @@
       "date": "2026-12-14",
       "holder": "髙井 淳"
     },
-    "updatedAt": "2026-12-17T17:02:22.525Z",
-    "currentPrice": 529,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
+    "currentPrice": 537,
     "splitFactor": 1,
     "initialPrice": 1021,
     "initialVolume": 7624500,
-    "recentVolume": 42200
+    "recentVolume": 33700
   },
   {
     "code": "5871",
-    "currentPrice": 1079,
+    "currentPrice": 1082,
     "splitFactor": 1,
     "initialPrice": 2020,
     "initialVolume": 4937400,
-    "recentVolume": 6400,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 2900,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "130A",
-    "currentPrice": 241,
+    "currentPrice": 248,
     "splitFactor": 1,
     "initialPrice": 2001,
     "initialVolume": 2075000,
-    "recentVolume": 139500,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 155300,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-12-09",
       "holder": "Long Corridor Asset Management Limited"
@@ -1798,30 +1798,30 @@
   },
   {
     "code": "135A",
-    "currentPrice": 3475,
+    "currentPrice": 3450,
     "splitFactor": 1,
     "initialPrice": 5190,
     "initialVolume": 4643800,
-    "recentVolume": 82700,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 67900,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "137A",
-    "currentPrice": 399,
+    "currentPrice": 412,
     "splitFactor": 1,
     "initialPrice": 3990,
     "initialVolume": 2167900,
-    "recentVolume": 3300,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 4900,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "138A",
-    "currentPrice": 1470,
+    "currentPrice": 1474,
     "splitFactor": 2,
     "initialPrice": 11700,
     "initialVolume": 359000,
-    "recentVolume": 2400,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 1700,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-10-28",
       "holder": "大谷 光徳"
@@ -1829,12 +1829,12 @@
   },
   {
     "code": "141A",
-    "currentPrice": 3575,
+    "currentPrice": 3605,
     "splitFactor": 1,
     "initialPrice": 2215,
     "initialVolume": 25103600,
-    "recentVolume": 481900,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 494100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-12-11",
       "holder": "株式会社Heroic investment"
@@ -1842,57 +1842,57 @@
   },
   {
     "code": "5858",
-    "currentPrice": 700,
+    "currentPrice": 705,
     "splitFactor": 2,
     "initialPrice": 3215,
     "initialVolume": 1976500,
-    "recentVolume": 7800,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 80600,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "142A",
-    "currentPrice": 660,
+    "currentPrice": 656,
     "splitFactor": 2,
     "initialPrice": 3980,
     "initialVolume": 721400,
-    "recentVolume": 7200,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 900,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "143A",
-    "currentPrice": 738,
+    "currentPrice": 777,
     "splitFactor": 1,
     "initialPrice": 2234,
     "initialVolume": 868500,
-    "recentVolume": 36500,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 212400,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "145A",
-    "currentPrice": 730,
+    "currentPrice": 723,
     "splitFactor": 1,
     "initialPrice": 1553,
     "initialVolume": 5170500,
-    "recentVolume": 5200,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 7500,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "147A",
-    "currentPrice": 1108,
+    "currentPrice": 1093,
     "splitFactor": 1,
     "initialPrice": 1563,
     "initialVolume": 11212100,
-    "recentVolume": 121000,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 48500,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "148A",
-    "currentPrice": 1312,
+    "currentPrice": 1304,
     "splitFactor": 1,
     "initialPrice": 2815,
     "initialVolume": 2713000,
-    "recentVolume": 1900,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 1200,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-12-04",
       "holder": "株式会社SBI証券"
@@ -1900,30 +1900,30 @@
   },
   {
     "code": "150A",
-    "currentPrice": 787,
+    "currentPrice": 818,
     "splitFactor": 1,
     "initialPrice": 893,
     "initialVolume": 5227400,
-    "recentVolume": 56600,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 65400,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "146A",
-    "currentPrice": 2955,
+    "currentPrice": 2996,
     "splitFactor": 2,
     "initialPrice": 3745,
     "initialVolume": 2383500,
-    "recentVolume": 47100,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 27100,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "149A",
-    "currentPrice": 729,
+    "currentPrice": 728,
     "splitFactor": 1,
     "initialPrice": 1671,
     "initialVolume": 4202400,
-    "recentVolume": 4100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 2800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-11-27",
       "holder": "光通信株式会社"
@@ -1931,98 +1931,98 @@
   },
   {
     "code": "151A",
-    "currentPrice": 520,
+    "currentPrice": 516,
     "splitFactor": 3,
     "initialPrice": 3225,
     "initialVolume": 2605100,
-    "recentVolume": 6400,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 10200,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "153A",
-    "currentPrice": 2650,
+    "currentPrice": 2715,
     "splitFactor": 1,
     "initialPrice": 2875,
     "initialVolume": 6611800,
-    "recentVolume": 335700,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 344100,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "156A",
-    "currentPrice": 712,
+    "currentPrice": 719,
     "splitFactor": 1,
     "initialPrice": 1085,
     "initialVolume": 2952000,
-    "recentVolume": 39400,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 25700,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "157A",
-    "currentPrice": 611,
+    "currentPrice": 623,
     "splitFactor": 1,
     "initialPrice": 1700,
     "initialVolume": 4633500,
-    "recentVolume": 41000,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 8100,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "160A",
-    "currentPrice": 1825,
+    "currentPrice": 1834,
     "splitFactor": 1,
     "initialPrice": 2923,
     "initialVolume": 1926100,
-    "recentVolume": 4300,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 12000,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "168A",
-    "currentPrice": 889,
+    "currentPrice": 880,
     "splitFactor": 1,
     "initialPrice": 2000,
     "initialVolume": 2091600,
-    "recentVolume": 7800,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 10500,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "175A",
-    "currentPrice": 575,
+    "currentPrice": 584,
     "splitFactor": 1,
     "initialPrice": 1580,
     "initialVolume": 1908400,
-    "recentVolume": 17800,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 5300,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "176A",
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "177A",
-    "currentPrice": 460,
+    "currentPrice": 478,
     "splitFactor": 1,
     "initialPrice": 2030,
     "initialVolume": 5384000,
-    "recentVolume": 6400,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 6100,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "184A",
-    "currentPrice": 480,
+    "currentPrice": 605,
     "splitFactor": 1,
     "initialPrice": 1282,
     "initialVolume": 3720300,
-    "recentVolume": 5000,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 774300,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "186A",
-    "currentPrice": 852,
+    "currentPrice": 862,
     "splitFactor": 1,
     "initialPrice": 1281,
     "initialVolume": 42052600,
-    "recentVolume": 2137700,
+    "recentVolume": 2252000,
     "firstEarningsDate": "2027-03-12",
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-11-19",
       "holder": "野村證券株式会社"
@@ -2030,12 +2030,12 @@
   },
   {
     "code": "189A",
-    "currentPrice": 979,
+    "currentPrice": 977,
     "splitFactor": 1,
     "initialPrice": 1308,
     "initialVolume": 3571200,
-    "recentVolume": 900,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 1600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-12-11",
       "holder": "株式会社CARPE DIEM"
@@ -2043,12 +2043,12 @@
   },
   {
     "code": "190A",
-    "currentPrice": 49,
+    "currentPrice": 52,
     "splitFactor": 1,
     "initialPrice": 255,
     "initialVolume": 15179200,
-    "recentVolume": 1119200,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 12746600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-11-26",
       "holder": "野村證券株式会社"
@@ -2056,30 +2056,30 @@
   },
   {
     "code": "192A",
-    "currentPrice": 1357,
+    "currentPrice": 1375,
     "splitFactor": 1,
     "initialPrice": 5940,
     "initialVolume": 1852800,
-    "recentVolume": 6200,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 25800,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "195A",
-    "currentPrice": 420,
+    "currentPrice": 419,
     "splitFactor": 1,
     "initialPrice": 1560,
     "initialVolume": 2745900,
-    "recentVolume": 6300,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 7400,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "194A",
-    "currentPrice": 1112,
+    "currentPrice": 1131,
     "splitFactor": 1,
     "initialPrice": 875,
     "initialVolume": 5011600,
-    "recentVolume": 88100,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 119100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-11-19",
       "holder": "野村證券株式会社"
@@ -2087,12 +2087,12 @@
   },
   {
     "code": "197A",
-    "currentPrice": 488,
+    "currentPrice": 490,
     "splitFactor": 1,
     "initialPrice": 430,
     "initialVolume": 9503300,
-    "recentVolume": 146300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 89100,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-12-02",
       "holder": "野中 雅貴"
@@ -2100,43 +2100,43 @@
   },
   {
     "code": "198A",
-    "currentPrice": 108,
+    "currentPrice": 105,
     "splitFactor": 1,
     "initialPrice": 450,
     "initialVolume": 5863200,
-    "recentVolume": 140300,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 90700,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "196A",
-    "currentPrice": 262,
+    "currentPrice": 269,
     "splitFactor": 1,
     "initialPrice": 368,
     "initialVolume": 4712300,
-    "recentVolume": 28600,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 27700,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "202A",
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "205A",
-    "currentPrice": 1320,
+    "currentPrice": 1345,
     "splitFactor": 1,
     "initialPrice": 2290,
     "initialVolume": 830500,
-    "recentVolume": 40600,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 67400,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "206A",
-    "currentPrice": 68,
+    "currentPrice": 61,
     "splitFactor": 1,
     "initialPrice": 489,
     "initialVolume": 2938600,
-    "recentVolume": 4610300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 1158900,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-12-07",
       "holder": "竹原 大"
@@ -2144,21 +2144,21 @@
   },
   {
     "code": "211A",
-    "currentPrice": 3070,
+    "currentPrice": 3035,
     "splitFactor": 1,
     "initialPrice": 3210,
     "initialVolume": 1233100,
-    "recentVolume": 4200,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 1100,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "212A",
-    "currentPrice": 3335,
+    "currentPrice": 3415,
     "splitFactor": 1,
     "initialPrice": 1213,
     "initialVolume": 10237700,
-    "recentVolume": 587300,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 360600,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-11-02",
       "holder": "株式会社オリーブ"
@@ -2166,12 +2166,12 @@
   },
   {
     "code": "215A",
-    "currentPrice": 1663,
+    "currentPrice": 1712,
     "splitFactor": 1,
     "initialPrice": 1850,
     "initialVolume": 27533300,
-    "recentVolume": 2409700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 2712700,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-12-01",
       "holder": "ノルウェー銀行"
@@ -2179,21 +2179,21 @@
   },
   {
     "code": "218A",
-    "currentPrice": 651,
+    "currentPrice": 666,
     "splitFactor": 1,
     "initialPrice": 454,
     "initialVolume": 3871800,
-    "recentVolume": 567100,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 359400,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "219A",
-    "currentPrice": 2760,
+    "currentPrice": 2776,
     "splitFactor": 1,
     "initialPrice": 1548,
     "initialVolume": 5322400,
-    "recentVolume": 387700,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "recentVolume": 348800,
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "largeHoldingReport": {
       "date": "2026-12-07",
       "holder": "福田 惠一"
@@ -2201,21 +2201,21 @@
   },
   {
     "code": "228A",
-    "currentPrice": 1709,
+    "currentPrice": 1627,
     "splitFactor": 1,
     "initialPrice": 1673,
     "initialVolume": 6378000,
-    "recentVolume": 1800,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 6700,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "241A",
-    "currentPrice": 262,
+    "currentPrice": 259,
     "splitFactor": 1,
     "initialPrice": 1941,
     "initialVolume": 2377600,
-    "recentVolume": 17900,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "recentVolume": 13600,
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "660A",
@@ -2223,13 +2223,13 @@
     "market": "グロース",
     "name": "RECEPTIONIST",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 609,
+    "currentPrice": 605,
     "splitFactor": 1,
     "initialPrice": 1012,
     "initialVolume": 4021100,
-    "recentVolume": 161400,
+    "recentVolume": 93500,
     "largeHoldingReport": {
       "date": "2026-12-11",
       "holder": "大宮 真里子"
@@ -2241,13 +2241,13 @@
     "market": "グロース",
     "name": "TOKIUM",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 922,
+    "currentPrice": 911,
     "splitFactor": 1,
     "initialPrice": 1490,
     "initialVolume": 1243300,
-    "recentVolume": 82600,
+    "recentVolume": 78000,
     "largeHoldingReport": {
       "date": "2026-12-02",
       "holder": "ニッセイ・キャピタル株式会社"
@@ -2259,13 +2259,13 @@
     "market": "スタンダード",
     "name": "ジャパンホームシールド（株）",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 1030,
+    "currentPrice": 1027,
     "splitFactor": 1,
     "initialPrice": 1153,
     "initialVolume": 637000,
-    "recentVolume": 64200,
+    "recentVolume": 69400,
     "largeHoldingReport": {
       "date": "2026-12-07",
       "holder": "コバルトインベストメント株式会社"
@@ -2277,13 +2277,13 @@
     "market": "グロース",
     "name": "HiJoJo Partners（株）",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 808,
+    "currentPrice": 756,
     "splitFactor": 1,
     "initialPrice": 517,
     "initialVolume": 7263300,
-    "recentVolume": 7216500
+    "recentVolume": 4089100
   },
   {
     "code": "669A",
@@ -2291,16 +2291,16 @@
     "market": "グロース",
     "name": "Ｍ＆Ａロイヤルアドバイザリー（株）",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 255,
+    "currentPrice": 250,
     "splitFactor": 1,
     "initialPrice": 274,
     "initialVolume": 15319700,
-    "recentVolume": 968100,
+    "recentVolume": 347300,
     "largeHoldingReport": {
-      "date": "2026-12-10",
-      "holder": "橋場 涼"
+      "date": "2026-12-17",
+      "holder": "株式会社ACNグループ"
     }
   },
   {
@@ -2309,13 +2309,13 @@
     "market": "グロース",
     "name": "ＮＯＴＡ（株）",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 974,
+    "currentPrice": 992,
     "splitFactor": 1,
     "initialPrice": 1337,
     "initialVolume": 6384600,
-    "recentVolume": 1157400
+    "recentVolume": 1496100
   },
   {
     "code": "674A",
@@ -2323,13 +2323,13 @@
     "market": "グロース",
     "name": "Ｂｅｙｏｎｔ",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 2798,
+    "currentPrice": 3300,
     "splitFactor": 1,
     "initialPrice": 2057,
     "initialVolume": 1498600,
-    "recentVolume": 2613600
+    "recentVolume": 2261600
   },
   {
     "code": "677A",
@@ -2337,13 +2337,13 @@
     "market": "グロース",
     "name": "FOLIOホールディングス",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 678,
+    "currentPrice": 720,
     "splitFactor": 1,
     "initialPrice": 721,
     "initialVolume": 2838400,
-    "recentVolume": 2838400
+    "recentVolume": 1172000
   },
   {
     "code": "676A",
@@ -2351,13 +2351,13 @@
     "market": "グロース",
     "name": "スマートニュース（株）",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed",
-    "currentPrice": 900,
+    "currentPrice": 850,
     "splitFactor": 1,
     "initialPrice": 1295,
     "initialVolume": 3137900,
-    "recentVolume": 1284900
+    "recentVolume": 928200
   },
   {
     "code": "681A",
@@ -2365,7 +2365,8 @@
     "market": "グロース",
     "name": "Ｂｅｒｒｙ",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "updatedAt": "2026-12-18T17:02:38.749Z",
+    "status": "listed"
   },
   {
     "code": "679A",
@@ -2373,7 +2374,7 @@
     "market": "プライム",
     "name": "WHI Holdings（※）",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z",
+    "updatedAt": "2026-12-18T17:02:38.749Z",
     "status": "listed"
   },
   {
@@ -2382,7 +2383,13 @@
     "market": "スタンダード",
     "name": "ＩＧホールディングス",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "updatedAt": "2026-12-18T17:02:38.749Z",
+    "status": "listed",
+    "currentPrice": 3110,
+    "splitFactor": 1,
+    "initialPrice": 3190,
+    "initialVolume": 574300,
+    "recentVolume": 574300
   },
   {
     "code": "688A",
@@ -2390,7 +2397,13 @@
     "market": "グロース",
     "name": "コネクティ",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "updatedAt": "2026-12-18T17:02:38.749Z",
+    "status": "listed",
+    "currentPrice": 1430,
+    "splitFactor": 1,
+    "initialPrice": 1500,
+    "initialVolume": 620800,
+    "recentVolume": 620800
   },
   {
     "code": "711A",
@@ -2398,7 +2411,7 @@
     "market": "スタンダード",
     "name": "ユニテックフーズ",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "updatedAt": "2026-12-18T17:02:38.749Z"
   },
   {
     "code": "710A",
@@ -2406,6 +2419,12 @@
     "market": "グロース",
     "name": "GROWTH VERSE",
     "discovered": true,
-    "updatedAt": "2026-12-17T17:02:22.525Z"
+    "updatedAt": "2026-12-18T17:02:38.749Z",
+    "status": "listed",
+    "currentPrice": 1736,
+    "splitFactor": 1,
+    "initialPrice": 1800,
+    "initialVolume": 1178900,
+    "recentVolume": 1178900
   }
 ]
