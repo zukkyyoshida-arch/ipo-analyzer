@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T17:03:30.596Z",
-  "asOf": "2026-09-29",
+  "generatedAt": "2026-12-22T17:03:24.008Z",
+  "asOf": "2026-09-30",
   "source": "J-Quants",
   "delayNote": "無料枠は約12週遅延",
   "items": {
@@ -734,8 +734,23 @@
         "discDate": "2026-06-30"
       },
       "prevFy": null,
-      "forecast": null,
-      "latestQuarter": null
+      "forecast": {
+        "period": "2027-05",
+        "sales": 2093000000,
+        "op": 306000000,
+        "np": 218000000,
+        "discDate": "2026-09-30"
+      },
+      "latestQuarter": {
+        "type": "1Q",
+        "periodEnd": "2026-08-31",
+        "sales": 439000000,
+        "op": 75000000,
+        "discDate": "2026-09-30",
+        "progressOpPct": 24.5,
+        "progressSalesPct": 21,
+        "cumulative": null
+      }
     },
     "194A": {
       "code": "194A",
