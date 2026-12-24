@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T17:03:40.729Z",
-  "scannedThrough": "2026-12-23",
+  "generatedAt": "2026-12-24T17:03:17.535Z",
+  "scannedThrough": "2026-12-24",
   "items": {
     "5016": {"ratioPercent":22.73,"fiscalYearEnd":"2026-03-31","submitDate":"2026-06-24","docId":"S100YINW","prevRatioPercent":14.46,"prevFiscalYearEnd":"2025-03-31"},
     "5537": {"ratioPercent":4.24,"fiscalYearEnd":"2025-12-31","submitDate":"2026-03-27","docId":"S100XV4H"},
@@ -61,7 +61,7 @@
     "260A": {"ratioPercent":12.16,"fiscalYearEnd":"2024-12-31","submitDate":"2025-03-27","docId":"S100VHCA"},
     "261A": {"ratioPercent":5.95,"fiscalYearEnd":"2025-12-31","submitDate":"2026-03-25","docId":"S100XTPW","prevRatioPercent":4.87,"prevFiscalYearEnd":"2024-12-31"},
     "262A": {"ratioPercent":18.18,"fiscalYearEnd":"2025-12-31","submitDate":"2026-03-24","docId":"S100XT2Q","prevRatioPercent":13.59,"prevFiscalYearEnd":"2024-12-31"},
-    "264A": {"ratioPercent":8.2,"fiscalYearEnd":"2025-09-30","submitDate":"2025-12-24","docId":"S100XCX0","prevRatioPercent":12.05,"prevFiscalYearEnd":"2024-09-30"},
+    "264A": {"ratioPercent":8.3,"fiscalYearEnd":"2026-09-30","submitDate":"2026-12-24","docId":"S100ZQMU","prevRatioPercent":8.2,"prevFiscalYearEnd":"2025-09-30"},
     "265A": {"ratioPercent":0.84,"fiscalYearEnd":"2025-12-31","submitDate":"2026-03-25","docId":"S100XTZB","prevRatioPercent":5.89,"prevFiscalYearEnd":"2024-12-31"},
     "268A": {"ratioPercent":63.19,"fiscalYearEnd":"2025-12-31","submitDate":"2026-03-24","docId":"S100XTB1","prevRatioPercent":60.21,"prevFiscalYearEnd":"2024-12-31"},
     "269A": {"ratioPercent":2.62,"fiscalYearEnd":"2026-09-30","submitDate":"2026-12-21","docId":"S100ZP6Y","prevRatioPercent":0.86,"prevFiscalYearEnd":"2025-09-30"},
@@ -165,8 +165,11 @@
     "607A": {"ratioPercent":18.18,"fiscalYearEnd":"2026-06-30","submitDate":"2026-09-30","docId":"S100Z5DN"},
     "618A": {"ratioPercent":9.1,"fiscalYearEnd":"2026-08-31","submitDate":"2026-11-24","docId":"S100ZJLJ"},
     "621A": {"ratioPercent":7.7,"fiscalYearEnd":"2026-09-30","submitDate":"2026-12-23","docId":"S100ZOJP"},
+    "622A": {"ratioPercent":7.68,"fiscalYearEnd":"2026-09-30","submitDate":"2026-12-24","docId":"S100ZQHS"},
     "625A": {"ratioPercent":7.88,"fiscalYearEnd":"2026-09-30","submitDate":"2026-12-17","docId":"S100ZOJY"},
     "634A": {"ratioPercent":0,"fiscalYearEnd":"2026-06-30","submitDate":"2026-09-29","docId":"S100Z4Z3"},
+    "652A": {"ratioPercent":4.5,"fiscalYearEnd":"2026-09-30","submitDate":"2026-12-24","docId":"S100ZQ37"},
+    "656A": {"ratioPercent":88.98,"fiscalYearEnd":"2026-09-30","submitDate":"2026-12-24","docId":"S100ZQKP"},
     "710A": {"ratioPercent":0,"fiscalYearEnd":"2026-09-30","submitDate":"2026-12-22","docId":"S100ZP4Q"}
   }
 }
