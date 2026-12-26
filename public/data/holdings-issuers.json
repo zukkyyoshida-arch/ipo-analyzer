@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:02:22.041Z",
+  "generatedAt": "2026-12-26T17:02:26.549Z",
   "items": [
     {"edinetCode":"E00410","code":"409A","name":"オリオンビール","listingDate":"2025-09-25"},
     {"edinetCode":"E00467","code":"250A","name":"シマダヤ","listingDate":"2024-10-01"},
@@ -192,6 +192,8 @@
     {"edinetCode":"E42325","code":"674A","name":"Ｂｅｙｏｎｔ","listingDate":"2026-12-11"},
     {"edinetCode":"E42339","code":"676A","name":"スマートニュース（株）","listingDate":"2026-12-15"},
     {"edinetCode":"E42353","code":"710A","name":"GROWTH VERSE","listingDate":"2026-12-18"},
-    {"edinetCode":"E42358","code":"677A","name":"FOLIOホールディングス","listingDate":"2026-12-17"}
+    {"edinetCode":"E42358","code":"677A","name":"FOLIOホールディングス","listingDate":"2026-12-17"},
+    {"edinetCode":"E42377","code":"711A","name":"ユニテックフーズ（株）","listingDate":"2026-12-22"},
+    {"edinetCode":"E42390","code":"686A","name":"ＩＧホールディングス","listingDate":"2026-12-18"}
   ]
 }
