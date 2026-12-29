@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T17:03:18.278Z",
-  "asOf": "2026-10-06",
+  "generatedAt": "2026-12-29T17:03:26.443Z",
+  "asOf": "2026-10-07",
   "source": "J-Quants",
   "delayNote": "無料枠は約12週遅延",
   "items": {
@@ -934,7 +934,7 @@
         "eqAR": 61.4,
         "cfo": -624000000,
         "sharesOutstanding": 19868700,
-        "discDate": "2026-09-14"
+        "discDate": "2026-10-07"
       },
       "prevFy": null,
       "forecast": null,
@@ -2418,7 +2418,16 @@
     },
     "428A": {
       "code": "428A",
-      "fy": null,
+      "fy": {
+        "period": "2026-08",
+        "sales": 12878000000,
+        "op": 851000000,
+        "np": 767000000,
+        "eqAR": 24.6,
+        "cfo": 1797000000,
+        "sharesOutstanding": 12800200,
+        "discDate": "2026-10-07"
+      },
       "prevFy": null,
       "forecast": {
         "period": "2027-08",
@@ -2427,16 +2436,7 @@
         "np": 785000000,
         "discDate": "2026-09-25"
       },
-      "latestQuarter": {
-        "type": "3Q",
-        "periodEnd": "2026-05-31",
-        "sales": 9361000000,
-        "op": 589000000,
-        "discDate": "2026-07-10",
-        "progressOpPct": 69.3,
-        "progressSalesPct": 76.1,
-        "cumulative": null
-      }
+      "latestQuarter": null
     },
     "429A": {
       "code": "429A",
