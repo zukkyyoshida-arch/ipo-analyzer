@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-30T17:03:21.968Z",
-  "asOf": "2026-12-14",
+  "generatedAt": "2026-12-31T23:28:41.571Z",
+  "asOf": "2027-01-01",
   "months": {
     "1": {
       "listedCount": 43,
       "itemCount": 43
     },
     "2": {
-      "listedCount": 152,
+      "listedCount": 145,
       "itemCount": 145
     },
     "3": {
-      "listedCount": 897,
+      "listedCount": 864,
       "itemCount": 864
     },
     "4": {
-      "listedCount": 37,
+      "listedCount": 33,
       "itemCount": 33
     },
     "5": {
@@ -23,7 +23,7 @@
       "itemCount": 42
     },
     "6": {
-      "listedCount": 150,
+      "listedCount": 144,
       "itemCount": 144
     },
     "7": {
@@ -31,23 +31,23 @@
       "itemCount": 42
     },
     "8": {
-      "listedCount": 128,
+      "listedCount": 123,
       "itemCount": 123
     },
     "9": {
-      "listedCount": 464,
+      "listedCount": 448,
       "itemCount": 448
     },
     "10": {
-      "listedCount": 42,
+      "listedCount": 39,
       "itemCount": 39
     },
     "11": {
-      "listedCount": 50,
+      "listedCount": 49,
       "itemCount": 49
     },
     "12": {
-      "listedCount": 238,
+      "listedCount": 234,
       "itemCount": 234
     }
   }
